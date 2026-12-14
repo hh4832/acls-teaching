@@ -23,7 +23,8 @@
 .k5{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .k5 .k{background:var(--paper);border:1px solid var(--line);border-top:8px solid var(--red);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px;min-height:190px}
 .k5 .k span{font:900 40px var(--font);color:var(--red);line-height:1}.k5 .k b{font-size:26px;color:var(--navy)}.k5 .k em{font-style:normal;font-size:18px;color:var(--muted);line-height:1.45}
-.vs{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;gap:10px}
+.vs{display:grid;grid-template-columns:1fr 70px 1fr;align-items:stretch;gap:10px}
+.vs i{align-self:center}
 .vs i{font-style:normal;font:900 30px var(--mono);color:var(--muted);text-align:center}
 .btn{display:inline-block;background:var(--red);color:#fff;font:700 24px var(--font);padding:12px 28px;border-radius:10px;text-decoration:none}
 .btn.ghost{background:var(--paper);color:var(--navy);border:2px solid var(--navy)}
@@ -57,7 +58,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 <section class="slide">
   <div class="kicker">Contents · 目錄</div><h2>目錄</h2><div class="rule"></div>
   <div class="toc">
-    <a class="toc-item" data-key="Chapter 一 · Assess" href="#"><span class="toc-no"></span><span class="toc-t">一｜評估</span><span class="toc-d">不穩定 vs 有症狀 → 定義 → 嚴重度看原因 → 昏痛喘休克低血壓</span></a>
+    <a class="toc-item" data-key="Chapter 一 · Assess" href="#"><span class="toc-no"></span><span class="toc-t">一｜評估</span><span class="toc-d">不穩定 vs 有症狀 → 昏痛喘休克低血壓 → 定義 → 嚴重度看原因</span></a>
     <a class="toc-item" data-key="Chapter 二 · Algorithm" href="#"><span class="toc-no"></span><span class="toc-t">二｜流程圖</span><span class="toc-d">圖 7-1 → 找潛在原因</span></a>
     <a class="toc-item" data-key="Chapter 三 · Treatment" href="#"><span class="toc-no"></span><span class="toc-t">三｜治療</span><span class="toc-d">Atropine 與阻斷位置、經皮節律器、dopamine / epinephrine、經靜脈節律器、特殊情況</span></a>
     <a class="toc-item" data-key="Chapter 四 · Teaching Station" href="#"><span class="toc-no"></span><span class="toc-t">四｜小站教學</span><span class="toc-d">情境練習、Megacode</span></a>
@@ -68,7 +69,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 <!-- ============ 01 ASSESS ============ -->
 <section class="slide divider">
   <div class="kicker" style="position:absolute;left:84px;top:64px">Chapter 一 · Assess</div>
-  <div class="big"><div class="no">01</div><h2>評估：臨床狀況比心律更重要</h2><p>是否不穩定 · 五個危險徵候 · 潛在原因</p></div>
+  <div class="big"><div class="no">01</div><h2>評估：臨床狀況比心律更重要</h2><p>是否不穩定 · 五個危險徵候</p></div>
 </section>
 
 <section class="slide">
@@ -84,12 +85,26 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 </section>
 
 <section class="slide">
+  <div class="kicker">評估 · 危險徵候</div>
+  <h2>心肺功能不良：昏痛喘休克低血壓</h2><div class="rule" style="margin-bottom:22px"></div>
+  <div class="k5">
+    <div class="k"><span>昏</span><b>急性意識改變</b><em>嗜睡、混亂、躁動</em></div>
+    <div class="k"><span>痛</span><b>缺血性胸痛</b><em>缺血性胸口不適</em></div>
+    <div class="k"><span>喘</span><b>急性心衰竭</b><em>肺水腫、呼吸喘、端坐呼吸</em></div>
+    <div class="k"><span>休克</span><b>休克徵象</b><em>冰冷、蒼白、冒冷汗、尿少</em></div>
+    <div class="k"><span>低血壓</span><b>低血壓</b><em>或其他灌流不足的表現</em></div>
+  </div>
+  <div class="callout red" style="margin-top:24px"><span class="h">判斷重點</span>這些徵候在<b>適當的呼吸道處置與通氣之後仍持續</b>，且認為是<b>心搏過緩造成</b> → 立即處置。</div>
+  <div class="notes">五個徵候在心搏過速流程也一模一樣，口訣「昏痛喘休克低血壓」：昏＝急性意識改變、痛＝缺血性胸痛、喘＝急性心衰竭、休克、低血壓。任何一項存在、且是心搏過緩造成，就走流程圖右邊的 atropine 路線。</div>
+</section>
+
+<section class="slide">
   <div class="kicker">評估 · 定義</div>
   <h2>心搏過緩：治療病人，不治療數字</h2><div class="rule" style="margin-bottom:22px"></div>
   <div class="cols c3" style="gap:22px">
     <div class="card navy"><div class="stat">&lt; 60<small> 次/分</small></div><h3 style="margin-top:12px">定義</h3><ul class="dots sm"><li>心電圖上的心搏過緩</li><li>運動員、睡眠中可為<b>正常生理</b></li></ul></div>
     <div class="card red"><div class="stat">&lt; 50<small> 次/分</small></div><h3 style="margin-top:12px">造成症狀時</h3><ul class="dots sm"><li>流程圖的起點：心率一般 &lt; 50</li><li><b>相對心搏過緩</b>：應該要快卻沒有快，心率落在正常區間（如休克、發燒、敗血症時 HR 仍 60–70）</li></ul></div>
-    <div class="card amber"><div class="stat" style="font-size:56px">症狀</div><h3 style="margin-top:12px">決定要不要治療</h3><ul class="dots sm"><li>無症狀或很輕 → 不一定要治療</li><li>例外：可能惡化或威脅生命的心律（如 AMI 合併<b>高度房室阻斷</b>）</li></ul></div>
+    <div class="card amber"><div class="stat" style="font-size:56px">症狀</div><h3 style="margin-top:12px">決定要不要治療</h3><ul class="dots sm"><li>無症狀或很輕 → 不一定要治療</li><li>例外：可能惡化或威脅生命的心律（如 AMI 合併<b>高度房室阻斷</b>）</li><li>治療方向：<b>治療心律</b>，還是<b>治療潛在原因</b>？</li></ul></div>
   </div>
   <div class="notes">「心率一般 &lt; 50」是流程圖第一格的寫法。數字只是門檻，真正的判斷是症狀和灌流。相對心搏過緩：休克、發燒、敗血症病人身體需要心跳變快，心率卻停在 60–70，心電圖不算過緩，但對這個病人已經不夠。問學員：心率 65 的敗血性休克病人，心跳正常嗎？</div>
 </section>
@@ -109,23 +124,6 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <div class="notes">先問學員：三度房室阻斷一定比竇性心搏過緩危險嗎？再翻兩個例子。左邊是教材綜論舉的例子：呼吸衰竭嚴重缺氧造成低血壓和心搏過緩，這時心搏過緩不是不穩定的原因，只治療心搏過緩、不處理缺氧不可能改善。右邊：代償良好的三度房室阻斷可能只是血壓偏低，其他相對穩定。結論：心搏過緩的治療取決於臨床表現的根本原因和嚴重度。</div>
 </section>
 
-<section class="slide">
-  <div class="kicker">評估 · 危險徵候</div>
-  <h2>心肺功能不良：昏痛喘休克低血壓</h2><div class="rule" style="margin-bottom:22px"></div>
-  <div class="k5">
-    <div class="k"><span>昏</span><b>急性意識改變</b><em>嗜睡、混亂、躁動</em></div>
-    <div class="k"><span>痛</span><b>缺血性胸痛</b><em>缺血性胸口不適</em></div>
-    <div class="k"><span>喘</span><b>急性心衰竭</b><em>肺水腫、呼吸喘、端坐呼吸</em></div>
-    <div class="k"><span>休克</span><b>休克徵象</b><em>冰冷、蒼白、冒冷汗、尿少</em></div>
-    <div class="k"><span>低血壓</span><b>低血壓</b><em>或其他灌流不足的表現</em></div>
-  </div>
-  <div class="cols c2" style="gap:22px;margin-top:24px">
-    <div class="callout red"><span class="h">判斷重點</span>這些徵候在<b>適當的呼吸道處置與通氣之後仍持續</b>，且認為是<b>心搏過緩造成</b> → 立即處置。</div>
-    <div class="callout ok"><span class="h">NEW 2025</span>2025 Part 9 第一個重點：快速評估臨床穩定度，並更詳細描述「器官灌流不良」如何表現為不穩定。</div>
-  </div>
-  <div class="notes">五個徵候在心搏過速流程也一模一樣，口訣「昏痛喘休克低血壓」：昏＝急性意識改變、痛＝缺血性胸痛、喘＝急性心衰竭、休克、低血壓。任何一項存在、且是心搏過緩造成，就走流程圖右邊的 atropine 路線。</div>
-</section>
-
 <!-- ============ 02 ALGORITHM ============ -->
 <section class="slide divider">
   <div class="kicker" style="position:absolute;left:84px;top:64px">Chapter 二 · Algorithm</div>
@@ -136,7 +134,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <div class="kicker">流程 · 圖 7-1</div>
   <h2>流程圖：成人有脈搏心搏過緩 <span class='tag new' style='font-size:16px'>2025</span></h2><div class="rule" style="margin-bottom:10px"></div>
   <svg class="flow" id="f71" viewBox="0 0 1440 640"></svg>
-  <div class="notes">依教材圖 7-1 重繪，數字是講課用的編號。走法：① 確認心率真的慢、且和臨床狀況不相符 → ② 一邊找原因一邊支持 → ③ 問有沒有心肺功能不良。沒有 → ④ 觀察、找原因。有且持續 → ⑤ atropine → 無效 ⑥ TCP 和／或 dopamine 或 epinephrine 點滴 → ⑦ 會診、經靜脈節律器。</div>
+  <div class="notes">依教材圖 7-1 重繪，數字是講課用的編號。走法：① 確認心率真的慢、且和臨床狀況不相符 → ② 一邊找原因一邊支持，口訣「O₂、IV、Monitor、Vital signs、EKG」→ ③ 問是否「不穩定」：昏痛喘休克低血壓。沒有 → ④ 觀察、找原因。有且持續 → ⑤ atropine → 無效 ⑥ TCP 和／或 dopamine 或 epinephrine 點滴 → ⑦ 會診、經靜脈節律器。</div>
 </section>
 
 <section class="slide">
@@ -172,11 +170,11 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <h2>Atropine：第一線 <span class="cor c2a">2a</span></h2><div class="rule" style="margin-bottom:20px"></div>
   <div class="cols c3" style="gap:22px">
     <div class="card navy"><h3>怎麼給</h3><ul class="dots sm"><li><span class="dose">1 mg IV</span> 快速推注</li><li>每 3–5 分鐘重複</li><li>總量最多 <span class="dose">3 mg</span></li><li>反轉副交感造成的心律變慢</li><li>用在<b>等待</b>經皮或經靜脈節律器時</li></ul></div>
-    <div class="card teal"><h3>適合誰</h3><ul class="dots sm"><li>有症狀的<b>竇性心搏過緩</b></li><li><b>房室結</b>層級的傳導阻斷</li><li>竇性停止</li><li>成人試驗：可改善心率與相關症狀徵候</li></ul></div>
-    <div class="card red"><h3>小心 / 可能無效</h3><ul class="dots sm"><li><b>急性冠心症</b>：增快心跳可能惡化缺氧、擴大梗塞</li><li><b>心臟移植</b>：缺乏迷走神經支配，可能無效</li><li><b>Mobitz II、三度合併新寬 QRS</b>：阻斷在結下，可能無效</li><li>劑量 &lt; 0.5 mg 可能使心跳更慢（教材）</li></ul></div>
+    <div class="card teal"><h3>適合誰：房室結以上</h3><div class="ecgbox" style="margin-top:6px"><canvas class="ecg" data-r="sb" data-h="80" data-sec="5" data-hr="48" data-label="竇性心搏過緩"></canvas></div><div class="ecgbox" style="margin-top:8px"><canvas class="ecg" data-r="wenck" data-h="80" data-sec="5" data-label="二度 I 型（房室結）"></canvas></div><p style="font-size:18px;margin-top:8px">也適用竇性停止</p></div>
+    <div class="card red"><h3>小心 / 可能無效</h3><ul class="dots sm"><li><b>急性冠心症</b>：增快心跳可能惡化缺氧、擴大梗塞</li><li><b>心臟移植</b>：缺乏迷走神經支配，可能無效</li><li><b>Mobitz II、三度合併新寬 QRS</b>：阻斷在結下，可能無效</li><li><b>劑量 &lt; 0.5 mg</b>：可能造成<b>矛盾性心搏過緩（paradoxical bradycardia）</b></li></ul></div>
   </div>
-  <div class="callout red" style="margin-top:22px"><span class="h">不要卡在 atropine</span>給 atropine <b>不應延遲</b>灌流不良病人的節律器。第一劑沒效，同時就準備 TCP 或點滴。</div>
-  <div class="notes">2025 Part 9：atropine 用於有血行動力學不穩定的急性心搏過緩是合理的（2a, B-NR），與教材 IIa 一致。「劑量小於 0.5 mg 可能矛盾性變慢」是教材與舊版 ACLS 的說法，2025 流程圖沒再寫，但第一劑已經是 1 mg，實務上不會碰到。</div>
+  <div class="callout red" style="margin-top:22px"><span class="h">灌流不良：不要等到打滿 3 mg</span>第一劑給下去，同時就準備 <b>dopamine / epinephrine 點滴</b>或 <b>TCP</b>；atropine 不應延遲節律器。</div>
+  <div class="notes">2025 Part 9：atropine 用於有血行動力學不穩定的急性心搏過緩是合理的（2a, B-NR），與教材 IIa 一致。劑量小於 0.5 mg 可能造成矛盾性心搏過緩（paradoxical bradycardia），所以首劑是 1 mg，不要分小劑量慢慢給。灌流不良的病人不要等到 3 mg 打滿才換下一步。</div>
 </section>
 
 <section class="slide">
@@ -362,8 +360,8 @@ body.m #mcw > .ecgbox{position:sticky;top:0;z-index:3}body.m #mcw .mc-stgs{grid-
 /* 圖 7-1 成人有脈搏心搏過緩 */
 flow("f71",[
  {x:6,y:20,w:300,h:110,t:"① 評估是否適合臨床狀況\n心率一般 < 50 次/分",k:"navy",fs:21},
- {x:6,y:175,w:300,h:250,t:"② 辨識並治療潛在原因\n維持呼吸道、給氧\n必要時正壓通氣\n監視器：心律、BP、SpO₂\nIV 管路\n12 導程 ECG（不可延誤）",fs:19},
- {x:356,y:215,w:270,h:170,t:"③ 持續心搏過緩\n造成心肺功能不良？\n低血壓 · 急性意識改變\n休克 · 缺血性胸痛\n急性心衰竭",k:"dec",fs:18},
+ {x:6,y:175,w:300,h:250,t:"② 辨識並治療潛在原因\nO₂ · IV · Monitor\nVital signs · EKG\n必要時正壓通氣\n12 導程不可延誤治療",k:"key",fs:20},
+ {x:356,y:215,w:270,h:170,t:"③ 是否「不穩定」？\n持續心搏過緩造成\n心肺功能不良\n昏痛喘休克低血壓",k:"dec",fs:19},
  {x:356,y:480,w:270,h:130,t:"④ 監測與觀察\n支持 ABC · 考慮給氧\n取得 12 導程",fs:19},
  {x:680,y:215,w:250,h:170,t:"⑤ Atropine\n1 mg IV 快速推注\n每 3–5 分鐘\n最大 3 mg",k:"key",fs:20},
  {x:985,y:175,w:240,h:250,t:"⑥ 若 atropine 無效\n經皮節律器 TCP\n和／或\nDopamine\n5–20 mcg/kg/min\n或 Epinephrine\n2–10 mcg/min",fs:19},
