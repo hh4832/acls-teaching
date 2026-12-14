@@ -100,7 +100,9 @@ const R={
   hyperk_sb:()=>regular(1.5,5,(a,t,rr)=>{P(a,t+.05,{amp:.38,sd:.032});G(a,t,t+.33,.01,.2);G(a,t,t+.41,.022,-1.35);G(a,t,t+.465,.022,-.45);G(a,t,t+.66,.042,.95);G(a,t,t+.59,.03,.1)}),
   stemi_sb:()=>regular(1.25,6,(a,t,rr)=>{P(a,t,{});N(a,t+.105,rr,{noT:1});G(a,t,t+.19,.03,.5);G(a,t,t+.25,.04,.55);G(a,t,t+.33,.055,.45)}),
   hyperk_sine:()=>regular(.75,10,(a,t,rr)=>{G(a,t,t+.08,.05,.9);G(a,t,t+.25,.07,-.7);G(a,t,t+.47,.07,.75)}),
-  sarrest:()=>{const L=8.9,a=arr(L);[0,1.1,2.2,5.6,6.7,7.8].forEach(t=>{P(a,t);N(a,t+.105,1.1)});return a},
+  sarrest:()=>{const L=9.9,a=arr(L);[0,1.3,2.6,6,7.3,8.6].forEach(t=>{P(a,t);N(a,t+.105,1.3)});return a},
+  avb1_sb:()=>regular(1.3,7,(a,t,rr)=>{P(a,t);N(a,t+.26,rr)}),
+  wenck_sb:()=>{const pp=1.1,L=13.2,a=arr(L),pr=[.14,.26,.36];for(let c=0;c<3;c++)for(let j=0;j<4;j++){const t=c*4.4+j*pp;P(a,t);if(j<3)N(a,t+pr[j],pp)}return a},
   apc:()=>{const L=6.1,a=arr(L);[0,.8,1.6,2.9,3.7,4.5,5.3].forEach(t=>{P(a,t);N(a,t+.105,.8)});P(a,2.1,{inv:true,amp:.11,sd:.018});N(a,2.21,.6);return a},
   vpc:()=>{const L=6.4,a=arr(L);[0,.8,1.6,3.2,4.0,4.8,5.6].forEach(t=>{P(a,t);N(a,t+.105,.8)});W(a,2.05,1,{amp:1.1});P(a,2.4);return a},
 };
