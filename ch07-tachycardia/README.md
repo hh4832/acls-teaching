@@ -1,6 +1,6 @@
 # 第 7 章 有症狀的心搏過速
 
-ACLS 精華〈第 7 章 有症狀的心搏過緩／過速心律不整的處置〉（楊久滕）心搏過速部分教學投影片，32 頁。心搏過緩另見 [`../ch07-bradycardia/`](../ch07-bradycardia/)。
+ACLS 精華〈第 7 章 有症狀的心搏過緩／過速心律不整的處置〉（楊久滕）心搏過速部分教學投影片，35 頁。心搏過緩另見 [`../ch07-bradycardia/`](../ch07-bradycardia/)。
 
 **線上播放：** https://hh4832.github.io/acls-teaching/ch07-tachycardia/
 
