@@ -70,7 +70,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
     <a class="toc-item" data-key="Chapter 二 · Algorithm" href="#"><span class="toc-no"></span><span class="toc-t">二｜流程圖</span><span class="toc-d">圖 7-2：評估與支持 → 是否不穩定 → 寬 / 窄 → 處置</span></a>
     <a class="toc-item" data-key="Chapter 三 · Cardioversion" href="#"><span class="toc-no"></span><span class="toc-t">三｜同步心臟整流</span><span class="toc-d">圖 7-3 能量、認識電擊器、導程與貼片、同步 vs 非同步</span></a>
     <a class="toc-item" data-key="Chapter 四 · Regular Narrow" href="#"><span class="toc-no"></span><span class="toc-t">四｜規則窄 QRS</span><span class="toc-d">竇性過速、PSVT、迷走神經刺激、adenosine、CCB / β-blocker</span></a>
-    <a class="toc-item" data-key="Chapter 五 · Regular Wide" href="#"><span class="toc-no"></span><span class="toc-t">五｜規則寬 QRS</span><span class="toc-d">VT 還是 SVT 合併變異傳導？抗心律不整藥物</span></a>
+    <a class="toc-item" data-key="Chapter 五 · Regular Wide" href="#"><span class="toc-no"></span><span class="toc-t">五｜規則寬 QRS</span><span class="toc-d">先當 VT、adenosine 鑑別、CCB 禁用、抗心律不整藥物</span></a>
     <a class="toc-item" data-key="Chapter 六 · Irregular" href="#"><span class="toc-no"></span><span class="toc-t">六｜不規則與多型</span><span class="toc-d">AF / AFL 速率控制與整流、早激發型 AF、多型 VT / TdP</span></a>
     <a class="toc-item" data-key="Chapter 七 · Teaching Station" href="#"><span class="toc-no"></span><span class="toc-t">七｜小站教學</span><span class="toc-d">情境練習、Megacode</span></a>
   </div>
@@ -184,22 +184,13 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <div class="kicker">同步整流 · 認識電擊器</div>
   <h2>電擊器：介面不同，核心邏輯一致</h2><div class="rule" style="margin-bottom:20px"></div>
   <style>.dv figure{margin:0;text-align:center}.dv img{display:block;border-radius:10px;border:1px solid #e3dfd6;background:#fff}.dv figcaption{font-size:15px}
-body.m .dv{grid-template-columns:1fr!important}body.m .dv img{width:100%;height:auto!important}</style>
-  <div class="cols dv" style="grid-template-columns:auto 1fr;gap:30px;align-items:start">
-    <div style="display:flex;gap:16px">
-      <figure><img src="../ch06-cardiac-arrest/img/defib-nihonkohden.webp" alt="Nihon Kohden cardiolife 去顫器" style="height:270px"><figcaption class="muted">Nihon Kohden cardiolife</figcaption></figure>
-      <figure><img src="../ch06-cardiac-arrest/img/defib-philips.webp" alt="Philips HeartStart XL 去顫器" style="height:270px"><figcaption class="muted">Philips HeartStart XL</figcaption></figure>
-    </div>
-    <figure><img src="img/defib-functions.webp" alt="電擊器四大功能：Monitor、去顫電擊／同步整流、AED、TCP" style="width:100%"></figure>
+body.m .dv{flex-wrap:wrap}body.m .dv img{width:100%;height:auto!important}</style>
+  <div class="dv" style="display:flex;gap:22px;justify-content:center;align-items:flex-end">
+    <figure><img src="../ch06-cardiac-arrest/img/defib-nihonkohden.webp" alt="Nihon Kohden cardiolife 去顫器" style="height:340px"><figcaption class="muted">Nihon Kohden cardiolife</figcaption></figure>
+    <figure><img src="../ch06-cardiac-arrest/img/defib-philips.webp" alt="Philips HeartStart XL 去顫器" style="height:340px"><figcaption class="muted">Philips HeartStart XL</figcaption></figure>
   </div>
-  <table class="tight" style="margin-top:20px">
-    <tr><th style="width:24%">功能</th><th>什麼時候用</th></tr>
-    <tr><td><b>Monitor 監視</b></td><td>接上導程看心律，是每一步判讀的基礎</td></tr>
-    <tr><td><b>去顫 / 同步整流</b></td><td>無脈搏 VF / pVT 去顫；有脈搏的不穩定心搏過速同步整流</td></tr>
-    <tr><td><b>AED 模式</b></td><td>機器自動分析、提示是否電擊</td></tr>
-    <tr><td><b>TCP 經皮節律器</b></td><td>有症狀的心搏過緩（見心搏過緩篇）</td></tr>
-  </table>
-  <div class="notes">院內電擊器廠牌、型號很多，旋鈕位置和按鍵名稱各不相同，但功能不外乎這四個。上課前先讓學員找到自己單位那台的：監視模式、能量旋鈕、SYNC 鍵、充電鍵、放電鍵。</div>
+  <div class="dv" style="margin-top:22px"><figure><img src="img/defib-functions.webp" alt="電擊器四大功能：Monitor、去顫電擊／同步整流、AED、TCP" style="height:280px;margin:0 auto"></figure></div>
+  <div class="notes">院內電擊器廠牌、型號很多，旋鈕位置和按鍵名稱各不相同，但功能不外乎這四個：Monitor 監視心律；去顫（無脈搏 VF / pVT）與同步整流（有脈搏的不穩定心搏過速）；AED 模式自動分析；TCP 經皮節律器（心搏過緩）。上課前先讓學員找到自己單位那台的：監視模式、能量旋鈕、SYNC 鍵、充電鍵、放電鍵。</div>
 </section>
 
 <section class="slide">
@@ -210,19 +201,18 @@ body.m .mon{grid-template-columns:1fr!important}body.m .mon img{width:100%;heigh
   <div class="cols mon" style="grid-template-columns:1.15fr 1fr;gap:28px;align-items:start">
     <div>
       <img src="img/monitor-leads.webp" alt="三導程電極貼片位置與旋鈕轉到 MONITOR" style="width:100%">
-      <table style="margin-top:14px">
-        <tr><th>電極位置</th><th style="width:16%">記號</th><th style="width:18%">導線</th></tr>
-        <tr><td>右鎖骨下凹</td><td><b>R</b></td><td>紅</td></tr>
-        <tr><td>左鎖骨下凹</td><td><b>L</b></td><td>黃</td></tr>
-        <tr><td>左腋前線最低肋間</td><td><b>F</b></td><td>綠</td></tr>
-      </table>
+      <div style="display:flex;gap:20px;margin-top:14px;align-items:flex-start">
+        <img src="img/lead-cable.webp" alt="導線上的胸部圖示標出每條線的位置" style="height:280px">
+        <div><ul class="dots sm" style="margin-top:0"><li><b>R</b>：右鎖骨下凹</li><li><b>L</b>：左鎖骨下凹</li><li><b>F</b>：左腋前線最低肋間</li></ul>
+        <div class="callout" style="margin-top:12px;font-size:20px"><span class="h">導線顏色</span>每台機器不同，不用背：看導線上的<b>圖示</b>貼。</div></div>
+      </div>
     </div>
     <div>
       <img src="img/monitor-paddle-lead.webp" alt="監視器畫面顯示「電擊板」導程，沒有心電圖" style="width:100%">
       <div class="callout red" style="margin-top:14px;font-size:21px"><span class="h">貼上去卻沒有波形？</span>① 導線有沒有接好　② 旋鈕是否在<b>監視模式</b>　③ 導程是否還停在「<b>電擊板</b>」→ 改成 <b>Lead II</b></div>
     </div>
   </div>
-  <div class="notes">導線顏色各廠牌、各規格不同（例如美規是白、黑、紅），以機器上的標示為準。右圖是本院電擊器：貼片都貼好了，畫面卻沒有心電圖，因為導程停在「電擊板」，要切換到 Lead II。</div>
+  <div class="notes">導線顏色每台機器不同，不要背顏色：導線上有胸部圖示，標出這條線貼哪裡。右圖是本院電擊器：貼片都貼好了，畫面卻沒有心電圖，因為導程停在「電擊板」，要切換到 Lead II。</div>
 </section>
 
 <section class="slide">
@@ -245,30 +235,19 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
 </section>
 
 <section class="slide">
-  <div class="kicker">同步整流 · 放電步驟</div>
-  <h2>放電三步驟：選能量 → 充電 → 放電</h2><div class="rule" style="margin-bottom:20px"></div>
+  <div class="kicker">同步整流 · 操作</div>
+  <h2>放電三步驟：活人記得先按 SYNC</h2><div class="rule" style="margin-bottom:16px"></div>
   <style>body.m .s3{grid-template-columns:1fr!important}body.m .s3 img{width:100%;height:auto!important}</style>
-  <div class="cols s3" style="grid-template-columns:auto 1fr;gap:34px;align-items:start">
-    <img src="img/sync-panel.webp" alt="電擊器面板：① 能量旋鈕 ② Charge ③ Shock，旁邊是 Sync 鍵" style="height:440px;display:block;border-radius:10px;border:1px solid #e3dfd6;background:#fff">
+  <div class="ecgbox"><canvas class="ecg" data-r="vt" data-h="150" data-sec="6" data-hr="180" data-sync data-label="SYNC 開啟：每個 QRS 上都有標記（虛線），放電對準 QRS、避開 T 波"></canvas></div>
+  <div class="cols s3" style="grid-template-columns:auto 1fr 1fr;gap:22px;margin-top:18px;align-items:start">
+    <img src="img/sync-panel.webp" alt="電擊器面板：① 能量旋鈕 ② Charge ③ Shock，旁邊是 Sync 鍵" style="height:400px;display:block;border-radius:10px;border:1px solid #e3dfd6;background:#fff">
+    <div class="card navy"><h3>同步整流（有脈搏）</h3><ul class="dots sm"><li>清醒病人<b>先鎮靜</b>；極度不穩定<b>勿延後</b></li><li>按 <b>SYNC</b>，確認每個 QRS 都有標記</li><li><b>① 選能量</b> → <b>② 充電</b> → 喊「大家離開」→ <b>③ 按住</b> Shock 直到放電</li><li>電擊後<b>可能要重新按 SYNC</b></li></ul></div>
     <div>
-      <div class="callout red"><span class="h">活人同步整流</span>病人有脈搏 → 先按 <b>SYNC</b>，確認每個 QRS 上都有標記，千萬記得開啟！</div>
-      <ul class="dots" style="margin-top:16px"><li><b>① 選能量</b>：旋鈕轉到目標焦耳</li><li><b>② 充電</b>：按 Charge，提醒大家準備</li><li><b>③ 放電</b>：喊「大家離開」，確認沒人碰病人後按 Shock</li></ul>
-      <div class="callout ok" style="margin-top:14px"><span class="h">去顫</span>無脈搏（VF / 無脈搏 VT）或多型 VT：<b>不按 SYNC</b>，直接三步驟。</div>
+      <div class="card red"><h3>去顫（不按 SYNC）</h3><ul class="dots sm"><li>無脈搏 VF / VT</li><li><b>多型 VT</b>：一律非同步高能量 <span class="cor c1">1</span></li><li>同步延遲且病情危急</li></ul></div>
+      <div class="callout red" style="margin-top:14px;font-size:20px"><span class="h">為什麼要同步</span>電擊落在 T 波（相對不反應期）可能誘發 <b>VF</b>。</div>
     </div>
   </div>
-  <div class="notes">不同廠牌的 1-2-3 位置不同，但順序一樣。同步整流時按住 Shock 鍵，機器會等到下一個 QRS 才放電，放電會有一點延遲是正常的，不要放手。</div>
-</section>
-
-<section class="slide">
-  <div class="kicker">同步整流 · 操作</div>
-  <h2>同步 vs 非同步：什麼時候要取消同步</h2><div class="rule" style="margin-bottom:18px"></div>
-  <div class="ecgbox"><canvas class="ecg" data-r="vt" data-h="200" data-sec="6" data-hr="180" data-sync data-label="SYNC 開啟：每個 QRS 上都有標記（虛線），放電對準 QRS"></canvas></div>
-  <div class="cols c3" style="gap:22px;margin-top:20px;align-items:start">
-    <div class="callout red"><span class="h">為什麼要同步</span>在 T 波（相對不反應期）電擊可能誘發 <b>VF</b>；同步讓放電落在 QRS 上。</div>
-    <div class="card navy"><h3>步驟</h3><ul class="dots sm"><li>清醒病人考慮<b>先鎮靜</b>；極度不穩定<b>勿延後</b></li><li>按 <b>SYNC</b>，確認每個 QRS 都有標記</li><li>選能量、充電、「大家離開」、<b>按住</b>放電鍵直到放電</li><li>電擊後<b>可能要重新同步</b>（很多機型電擊後回到非同步）</li></ul></div>
-    <div class="card red"><h3>改用非同步（去顫）</h3><ul class="dots sm"><li><b>多型 VT</b>：一律非同步高能量 <span class="cor c1">1</span></li><li>波形不規則、<b>同步延遲</b>且病情危急</li><li>無脈搏 → 走心臟停止流程</li></ul></div>
-  </div>
-  <div class="notes">小站最常見的錯：同步整流後忘記機器跳回非同步，下一次就變成非同步電擊；或是多型 VT 一直按同步、機器一直找不到 QRS 不放電。2025 Part 9 重點之一：多型 VT 一律視為不穩定，立即去顫，延遲電擊會讓預後變差。</div>
+  <div class="notes">不同廠牌的 1-2-3 位置不同，但順序一樣。同步整流時按住 Shock 鍵，機器會等到下一個 QRS 才放電，有一點延遲是正常的，不要放手。小站最常見的錯：同步整流後忘記機器跳回非同步，下一次就變成非同步電擊；或是多型 VT 一直按同步、機器找不到 QRS 不放電。2025 Part 9：多型 VT 一律視為不穩定，立即去顫，延遲電擊會讓預後變差。</div>
 </section>
 
 <!-- ============ 04 REGULAR NARROW ============ -->
@@ -319,13 +298,10 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
   <h2>Adenosine <span class="cor c1">1</span>：快推、快沖、準備電擊器</h2><div class="rule" style="margin-bottom:18px"></div>
   <div class="cols c3" style="gap:20px">
     <div class="card navy"><h3>怎麼給</h3><ul class="dots sm"><li><span class="dose">6 mg</span> 由<b>右前肘</b>大條靜脈<b>快速推注</b></li><li>半衰期極短：IV 接<b>三通閥</b>，一端接藥、一端接 <b>20 mL</b> 生理食鹽水，推完藥立刻沖</li><li>1–2 分鐘無效 → <span class="dose">12 mg</span> 同法</li></ul></div>
-    <div class="card amber"><h3>劑量調整</h3><ul class="dots sm"><li><b>加量</b>：theophylline、caffeine（拮抗作用）</li><li><b>減半 3 mg</b>：dipyridamole、carbamazepine，藥物交互作用使效果增強</li><li><b>心臟移植</b>：去神經化，反應更難預期，更容易 asystole → 減半</li><li>中心靜脈給藥 → 減半</li><li>實務上常從<b>低劑量</b>（減半）開始</li><li>懷孕：安全有效</li></ul></div>
+    <div class="card amber"><h3>劑量調整</h3><ul class="dots sm"><li><b>加量</b>：theophylline、caffeine（拮抗作用）</li><li><b>需要減量</b>：dipyridamole、carbamazepine（藥物交互作用使效果增強）、心臟移植（去神經化，反應難預期，更容易 asystole）、中心靜脈給藥</li><li>減多少沒有定數，實務上從<b>半劑量 3 mg</b> 開始</li><li>懷孕：安全有效</li></ul></div>
     <div class="card red"><h3>副作用與禁忌</h3><ul class="dots sm"><li>臉潮紅、喘、胸悶，多為暫時；先告訴病人「會有幾秒很不舒服」</li><li><b>禁忌：AF ＋ WPW</b>，可能誘發 VF → 旁邊<b>備好去顫器</b></li><li><b>禁忌：氣喘</b>，可能誘發氣喘發作</li></ul></div>
   </div>
-  <div class="cols c2" style="gap:22px;margin-top:20px">
-    <div class="callout ok"><span class="h">比 CCB 好的地方</span>效果較快、較安全、副作用少；amiodarone 也可終止 PSVT，但較慢且可能引起別的心律不整。</div>
-    <div class="callout"><span class="h">矯正後</span>觀察是否復發 → 再給 adenosine 或長效房室結阻斷劑（CCB 或 β-blocker）。</div>
-  </div>
+  <div class="callout" style="margin-top:20px"><span class="h">矯正後</span>觀察是否復發 → 再給 adenosine 或長效房室結阻斷劑（CCB 或 β-blocker）。</div>
   <div class="notes">⚠ 教材寫「不穩定、規則窄 QRS，同步整流前可先試 adenosine（IIb）」。2025 Part 9 把 adenosine 用於規則窄 QRS 心搏過速的急性治療列為 Class 1（B-R），不穩定者仍以同步整流為 Class 1；流程圖寫法是「同步整流，若為規則窄 QRS 考慮 adenosine」。講課重點：不穩定時可以在準備電擊的同時推 adenosine，但不能因為 adenosine 而延誤電擊。</div>
 </section>
 
@@ -343,10 +319,7 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
     <tr><td><b>Verapamil</b> <span class="cor c2a">2a</span></td><td class="dose">2.5–5 mg IV 2 分鐘（老人 3 分鐘）；每 15–30 分鐘 5–10 mg，總量 20 mg</td></tr>
     <tr><td><b>β-blocker</b></td><td>metoprolol、atenolol、esmolol、propranolol：2025 無正式 COR，支持文字指出一般安全、可終止穩定規則窄 QRS</td></tr>
   </table>
-  <div class="cols c2" style="gap:18px;margin-top:16px">
-    <div class="callout red"><span class="h">注意</span><ul class="dots sm" style="margin:0"><li>CCB 只用於<b>窄 QRS</b></li><li>不要合併兩種長效：CCB ＋ β-blocker 作用重疊 → 嚴重心搏過緩（短效 adenosine 可合併）</li><li>LV 收縮功能不良、失代償心衰竭：不用 ND-CCB 與 IV β-blocker <span class="cor c3">3 有害</span></li></ul></div>
-    <div class="callout red"><span class="h">早激發（WPW）禁忌</span>WPW 合併 AF / AFL：房室結阻斷劑<b>禁忌</b>，可能誘發 VF。</div>
-  </div>
+  <div class="callout red" style="margin-top:16px"><span class="h">注意與禁忌</span><ul class="dots sm" style="margin:0"><li>CCB 只用於<b>窄 QRS</b></li><li>不要合併兩種長效：CCB ＋ β-blocker 作用重疊 → 嚴重心搏過緩（短效 adenosine 可合併）</li><li>LV 收縮功能不良、失代償心衰竭：不用非雙氫吡啶類 CCB 與 IV β-blocker <span class="cor c3">3 有害</span></li><li><b>禁忌</b>：早激發（WPW）合併 AF / AFL，房室結阻斷劑可能誘發 VF</li></ul></div>
   <div class="notes">β-blocker 副作用：心搏過緩、傳導延遲、低血壓；COPD 與鬱血性心衰竭小心（2025 支持文字認為 β-blocker 在 COPD 是安全的）。Labetalol 常用於高血壓而非心律不整。</div>
 </section>
 
@@ -365,21 +338,31 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
     <div class="card navy"><h3>三個步驟</h3><ul class="dots sm">
       <li><b>① 穩定還是不穩定？</b>不穩定 → 假設為 <b>VT</b>，立即同步整流 <span class="cor c1">1</span></li>
       <li><b>② 儘早 12 導程</b>評估心律，考慮會診專家；任何時候變不穩定 → 同步整流；變 VF 或多型 VT → 去顫</li>
-      <li><b>③ 規則還是不規則？</b>規則：VT 或 SVT 合併變異傳導；不規則：AF 合併變異傳導、早激發型 AF、多型 VT / TdP</li>
-      <li>穩定但藥物無效或禁忌 → 同步整流 <span class="cor c1">1</span></li></ul></div>
+      <li><b>③ 穩定 → 藥物治療</b>；藥物無效或禁忌 → 同步整流 <span class="cor c1">1</span></li></ul></div>
   </div>
   <div class="notes">無法分辨時，先當 VT 處理比較安全：把 VT 當 SVT 給 verapamil 可能造成嚴重低血壓甚至心臟停止；把 SVT 當 VT 給 procainamide 或整流，通常不會出大事。</div>
 </section>
 
 <section class="slide">
   <div class="kicker">規則寬 · Adenosine</div>
-  <h2>寬 QRS 的 adenosine：只用在穩定、規則、單型 <span class="cor c2b">2b</span></h2><div class="rule" style="margin-bottom:20px"></div>
+  <h2>寬 QRS 的 adenosine：必須穩定且單型 <span class="cor c2b">2b</span></h2><div class="rule" style="margin-bottom:20px"></div>
   <div class="cols c2" style="gap:24px">
-    <div class="card teal"><h3>可以用</h3><ul class="dots sm"><li><b>穩定</b>、<b>規則</b>、<b>單型</b>、來源不明的寬 QRS</li><li>劑量同 PSVT：6 mg → 12 mg（教材：失敗可再一次 12 mg）</li><li>SVT 合併變異傳導：可能暫時變慢或轉回竇性</li><li>VT：通常無效，但藥效短，不影響血流動力</li><li>隨時準備<b>去顫器</b></li></ul></div>
-    <div class="card red"><h3>不可以用 <span class="cor c3">3 有害</span></h3><ul class="dots sm"><li><b>不穩定</b>的寬 QRS</li><li><b>不規則</b>（irregularly irregular）的寬 QRS</li><li><b>多型</b>寬 QRS → 可能引起 VF</li><li>早激發型：可能變 AF 合併快速心室反應，甚至 VF</li></ul></div>
+    <div class="card teal"><h3>可以用：穩定、規則、單型</h3><ul class="dots sm"><li>用途是<b>鑑別</b>：<b>SVT 合併變異傳導</b>會暫時變慢或轉回竇性</li><li>VT 通常無效，但<b>半衰期極短</b>，給了頂多無效，不影響血流動力</li><li>劑量同 PSVT：6 mg → 12 mg</li><li>隨時準備<b>去顫器</b></li></ul></div>
+    <div class="card red"><h3>禁用 <span class="cor c3">3 有害</span></h3><ul class="dots sm"><li><b>不穩定</b>：直接同步整流</li><li><b>不規則</b>或多型：可能引起 VF</li><li><b>WPW</b>（早激發）：可能變 AF 合併極快心室反應，甚至 VF</li></ul></div>
   </div>
-  <div class="callout red" style="margin-top:22px"><span class="h">Verapamil / Diltiazem <span class="cor c3">3 有害</span></span>寬 QRS 心搏過速<b>禁用</b>，除非已確認為心室上來源；VT 病人用了會造成嚴重低血壓。</div>
-  <div class="notes">2025 Part 9：穩定、規則、單型寬 QRS 可考慮 adenosine 治療或診斷（2b, B-NR）；不穩定、不規則或多型不應給 adenosine（3: Harm, C-LD）；verapamil 與 diltiazem 不應給（3: Harm, B-NR）。</div>
+  <div class="ecgbox" style="margin-top:22px"><canvas class="ecg" data-r="vt" data-h="130" data-sec="8" data-hr="180" data-label="規則、單型寬 QRS：穩定時可試 adenosine 鑑別"></canvas></div>
+  <div class="notes">2025 Part 9：穩定、規則、單型寬 QRS 可考慮 adenosine 治療或診斷（2b, B-NR）；不穩定、不規則或多型不應給 adenosine（3: Harm, C-LD）。重點：adenosine 在寬 QRS 的角色是鑑別 SVT 合併變異傳導；半衰期只有幾秒，就算其實是 VT，給了頂多無效。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">規則寬 · CCB 禁用</div>
+  <h2>寬 QRS 禁用 CCB：不要拿 CCB 來鑑別 <span class="cor c3">3 有害</span></h2><div class="rule" style="margin-bottom:22px"></div>
+  <div class="cols c2" style="gap:26px">
+    <div class="card teal"><h3>Adenosine：給錯頂多無效</h3><ul class="dots"><li>半衰期只有<b>數秒</b></li><li>其實是 VT → 通常沒反應，很快代謝掉</li><li>穩定、規則、單型時可用來<b>鑑別</b></li></ul></div>
+    <div class="card red"><h3>Verapamil / Diltiazem：給錯會休克</h3><ul class="dots"><li>作用時間長，負向收縮力 ＋ 血管擴張</li><li>其實是 VT → <b>嚴重低血壓、休克</b>，甚至心臟停止</li><li>除非已<b>確認</b>為心室上來源，寬 QRS 一律不用</li></ul></div>
+  </div>
+  <div class="callout red" style="margin-top:26px;font-size:24px"><span class="h">記住</span>規則寬 QRS 分不出來 → <b>先當 VT</b>。想鑑別用 adenosine，<b>不用 CCB</b>。</div>
+  <div class="notes">2025 Part 9：寬 QRS 心搏過速不應給 verapamil 與 diltiazem（3: Harm, B-NR），除非已知是心室上來源。把 VT 當 SVT 給 verapamil，是造成醫源性休克的經典錯誤。</div>
 </section>
 
 <section class="slide">
@@ -387,15 +370,13 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
   <h2>穩定單型 VT：靜脈抗心律不整藥物 <span class="cor c2b">2b</span></h2><div class="rule" style="margin-bottom:16px"></div>
   <table class="tight">
     <tr><th style="width:17%">藥物</th><th style="width:40%">劑量</th><th>重點</th></tr>
-    <tr><td><b>Procainamide</b></td><td class="dose">20–50 mg/min（或每 5 分鐘 100 mg）<br>維持 1–4 mg/min</td><td>研究顯示終止穩定單型 VT 優於 lidocaine；QT 延長、心衰竭避免</td></tr>
+    <tr><td><b>Procainamide</b><br><span class="muted" style="font-size:16px">台灣沒有</span></td><td class="dose">20–50 mg/min（或每 5 分鐘 100 mg）<br>維持 1–4 mg/min</td><td>研究顯示終止穩定單型 VT 優於 lidocaine；QT 延長、心衰竭避免</td></tr>
     <tr><td><b>Amiodarone</b></td><td class="dose">150 mg 給 10 分鐘，可重複<br>1 mg/min × 6 h → 0.5 mg/min × 18 h</td><td>冠心症合併心室功能不良者有效；最大 2.2 g/天；高劑量增加低血壓</td></tr>
     <tr><td><b>Sotalol</b></td><td class="dose">100 mg（1.5 mg/kg）給 5 分鐘</td><td>2025 與 procainamide、amiodarone 並列；QT 延長避免（劑量依 2020 流程圖）</td></tr>
+    <tr><td><b>β-blocker</b></td><td>—</td><td>可考慮作為<b>輔助治療</b>；兒茶酚胺敏感型多型 VT（<b>CPVT</b>）</td></tr>
     <tr><td><b>Lidocaine</b></td><td class="dose">1–1.5 mg/kg，每 5–10 分鐘 0.5–0.75 mg/kg，最多 3 mg/kg；維持 1–4 mg/min</td><td>二線；2025 無正式建議，對穩定 VT 的效益不明確</td></tr>
   </table>
-  <div class="cols c2" style="gap:20px;margin-top:16px">
-    <div class="callout"><span class="h">一次一種</span>用了一種抗心律不整藥物，未會診專家前勿再加第二種（教材）。</div>
-    <div class="callout ok"><span class="h">藥物無效</span>考慮<b>同步整流</b> <span class="cor c1">1</span> 或會診專家。</div>
-  </div>
+  <div class="callout ok" style="margin-top:16px"><span class="h">藥物無效</span>考慮<b>同步整流</b> <span class="cor c1">1</span> 或會診專家。</div>
   <div class="notes">⚠ 教材：procainamide IIa、amiodarone IIb。2025 Part 9：amiodarone、procainamide 或 sotalol 都是「可考慮」2b（B-R），沒有優劣排序。Sotalol 劑量 2025 支持文字沒寫，這裡沿用 2020 流程圖的 100 mg（1.5 mg/kg）5 分鐘，請講師依院內處方集確認。Procainamide 停止的四個條件：心律不整被抑制、低血壓、QRS 變寬超過 50%、總量 17 mg/kg。</div>
 </section>
 
@@ -422,10 +403,10 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
 
 <section class="slide">
   <div class="kicker">不規則 · 速率控制</div>
-  <h2>速率控制：β-blocker 或 ND-CCB <span class="cor c1">1</span></h2><div class="rule" style="margin-bottom:14px"></div>
+  <h2>速率控制：β-blocker 或非雙氫吡啶類鈣離子阻斷劑 <span class="cor c1">1</span></h2><div class="rule" style="margin-bottom:14px"></div>
   <table class="tight">
     <tr><th style="width:17%">藥物</th><th style="width:33%">起始</th><th style="width:24%">維持</th><th>COR / 注意</th></tr>
-    <tr><td><b>Diltiazem</b></td><td class="dose">0.25 mg/kg IV 2 分鐘</td><td class="dose">5–10 mg/h</td><td rowspan="2"><span class="cor c1">1</span>（無早激發）；負向收縮力，HFpEF 較能耐受</td></tr>
+    <tr><td><b>Diltiazem</b></td><td class="dose">0.25 mg/kg IV 2 分鐘</td><td class="dose">5–10 mg/h</td><td rowspan="2"><span class="cor c1">1</span>（無早激發）；非雙氫吡啶類 CCB（nondihydropyridine），負向收縮力，HFpEF 較能耐受</td></tr>
     <tr><td><b>Verapamil</b></td><td class="dose">0.075–0.15 mg/kg IV 2 分鐘</td><td class="dose">0.005 mg/kg/min</td></tr>
     <tr><td><b>Metoprolol</b></td><td class="dose">2.5–5 mg IV 2 分鐘，最多 3 劑</td><td>—</td><td rowspan="3"><span class="cor c1">1</span>（無早激發）；心肌病變可安全使用，失代償者可能有害</td></tr>
     <tr><td><b>Esmolol</b></td><td class="dose">500 mcg/kg IV 1 分鐘</td><td class="dose">50–300 mcg/kg/min</td></tr>
@@ -433,19 +414,20 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
     <tr><td><b>Amiodarone</b></td><td class="dose">300 mg IV 1 小時</td><td class="dose">10–50 mg/h × 24 h</td><td>重症病人 <span class="cor c2a">2a</span>；可能轉回竇性</td></tr>
     <tr><td><b>Digoxin</b></td><td class="dose">0.25 mg IV，可重複</td><td>24 h 最多 1.5 mg</td><td>多為輔助；腎功能不全小心</td></tr>
   </table>
-  <div class="callout red" style="margin-top:14px;font-size:20px"><span class="h">LV 收縮功能不良 / 失代償心衰竭</span>ND-CCB 與 IV β-blocker <span class="cor c3">3 有害</span> → 考慮 amiodarone、digoxin；速率控制無效或不適合 → 整流。</div>
+  <div class="callout red" style="margin-top:14px;font-size:20px"><span class="h">LV 收縮功能不良 / 失代償心衰竭</span>非雙氫吡啶類 CCB（diltiazem、verapamil）與 IV β-blocker <span class="cor c3">3 有害</span> → 考慮 amiodarone、digoxin；速率控制無效或不適合 → 整流。</div>
   <div class="notes">⚠ 這張表依 2025 Part 9 Table 2，和教材表 7-1 有幾處不同：教材 diltiazem 維持 5–15 mg/h（2025：5–10）；教材 metoprolol 5 mg 每 5 分鐘到 15 mg（2025：2.5–5 mg、最多 3 劑）；AF 速率控制 β-blocker / CCB 教材 IIa，2025 升為 Class 1（B-NR）。</div>
 </section>
 
 <section class="slide">
   <div class="kicker">不規則 · 早激發型 AF</div>
-  <h2>早激發型 AF（WPW）：房室結阻斷劑會害死人</h2><div class="rule" style="margin-bottom:20px"></div>
+  <h2>早激發型 AF（WPW）：房室結阻斷劑會害死人</h2><div class="rule" style="margin-bottom:16px"></div>
+  <div class="ecgbox" style="margin-bottom:16px"><canvas class="ecg" data-r="af_wpw" data-h="150" data-sec="8" data-hr="220" data-label="早激發型 AF：非常快、不規則、寬且形狀多變"></canvas></div>
   <div class="cols c2" style="gap:24px">
     <div class="card red"><h3>為什麼</h3><ul class="dots sm"><li>心房衝動經<b>房室結</b>和<b>副傳導路徑</b>（Kent 束）兩條路下傳</li><li>阻斷房室結 → 衝動全走副傳導路徑 → 心室速率<b>更快</b>，可能變 <b>VF</b></li><li>心電圖：<b>不規則、非常快、寬且形狀多變</b>的 QRS</li></ul></div>
     <div class="card navy"><h3>怎麼處理</h3><ul class="dots sm"><li>心率通常非常快，多需要<b>緊急同步整流</b></li><li>無法同步、無效或反覆發作 → 矯正節律藥物（如 procainamide），會診專家</li><li>不規則寬 QRS 都要先想到早激發型 AF</li></ul></div>
   </div>
-  <div class="callout red" style="margin-top:24px"><span class="h">禁用 <span class="cor c3">3 有害</span></span>adenosine、ND-CCB（diltiazem、verapamil）、β-blocker、digoxin，以及 <b>IV amiodarone</b>。</div>
-  <div class="notes">⚠ 教材表 7-1 寫 amiodarone 可用於「控制早激發心房心律不整中副傳導路徑的心室速率」，內文也說 AF 心衰竭病人可用 amiodarone。2025 Part 9 明確寫：早激發型 AF / AFL 不應給 digoxin、ND-CCB、β-blocker 和 IV amiodarone（3: Harm, C-LD）。講課時要更正。</div>
+  <div class="callout red" style="margin-top:16px"><span class="h">禁用 <span class="cor c3">3 有害</span></span>adenosine、非雙氫吡啶類 CCB（diltiazem、verapamil）、β-blocker、digoxin，以及 <b>IV amiodarone</b>。</div>
+  <div class="notes">⚠ 教材表 7-1 寫 amiodarone 可用於「控制早激發心房心律不整中副傳導路徑的心室速率」，內文也說 AF 心衰竭病人可用 amiodarone。2025 Part 9 明確寫：早激發型 AF / AFL 不應給 digoxin、非雙氫吡啶類 CCB、β-blocker 和 IV amiodarone（3: Harm, C-LD）。講課時要更正。</div>
 </section>
 
 <section class="slide">
@@ -456,8 +438,8 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
     <div class="callout red"><span class="h">持續性多型 VT</span>一律視為不穩定，<b>立即非同步電擊</b> <span class="cor c1">1</span>，如同 VF 治療；延遲電擊會讓預後變差。</div>
   </div>
   <div class="cols c2" style="gap:22px;margin-top:18px">
-    <div class="card amber"><h3>竇性心律時 QT 延長 → TdP</h3><ul class="dots sm"><li>停止造成 QT 延長的藥物；矯正電解質（K、Mg）</li><li>反覆發作：<b>magnesium 1–2 g IV 15 分鐘</b> <span class="cor c2b">2b</span></li><li>合併心搏過緩或停頓：節律器或 isoproterenol</li><li>家族性長 QT：Mg、節律器、β-blocker，避免 isoproterenol</li></ul></div>
-    <div class="card navy"><h3>QT 正常 → 想心肌缺血</h3><ul class="dots sm"><li>反覆發作：IV <b>amiodarone</b> 或 <b>lidocaine</b>，並處理缺血 <span class="cor c2b">2b</span></li><li>β-blocker、心導管打通血管</li><li>常規 magnesium <span class="cor c3">3 無益</span></li></ul></div>
+    <div class="card amber"><h3>竇性心律時 QT 延長 → TdP</h3><ul class="dots sm"><li>停止造成 QT 延長的藥物；矯正電解質（K、Mg）</li><li>反覆發作：<b>magnesium 1–2 g IV 15 分鐘</b> <span class="cor c2b">2b</span></li><li>家族性長 QT：Mg、節律器、β-blocker，避免 isoproterenol</li></ul></div>
+    <div class="card navy"><h3>QT 正常：不是 TdP 的多型 VT</h3><ul class="dots sm"><li>病人有脈搏，不是 VF</li><li>反覆發作：IV <b>amiodarone</b> 或 <b>lidocaine</b> <span class="cor c2b">2b</span></li><li>想到<b>心肌缺血</b>：β-blocker、心導管打通血管</li><li>常規 magnesium <span class="cor c3">3 無益</span></li></ul></div>
   </div>
   <div class="notes">⚠ 教材寫「鎂於正常 QT 間期的多型 VT 無效（IIb）」，2025 寫成 3: No Benefit（C-LD）。TdP 一定是多型 VT，但多型 VT 不一定是 TdP，要看竇性心律時有沒有 QT 延長。</div>
 </section>
@@ -480,7 +462,7 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
 </style>
   <div class="cols c46" style="gap:26px;align-items:start">
     <div class="card teal"><div class="ecgbox"><canvas class="ecg" data-r="psvt" data-h="130" data-sec="6" data-hr="180" data-lead=" "></canvas></div><p style="font-size:22px;margin-top:14px;line-height:1.55">32 歲女性突然心悸 30 分鐘。BP 118/76，意識清楚、無胸痛。</p></div>
-    <div class="qa"><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">穩定嗎？</div><div class="ans"><b>穩定</b>：沒有昏痛喘休克低血壓</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">心律？</div><div class="ans">規則窄 QRS → <b>PSVT</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">第一步處置？</div><div class="ans">O₂（SpO₂ 低才給）· IV · Monitor · EKG</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">第一線處置？</div><div class="ans"><b>改良式 Valsalva</b> → <b>adenosine 6 mg</b> 快推＋沖洗 → 12 mg</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">仍無效或復發？</div><div class="ans"><b>diltiazem</b> 或 <b>verapamil</b>（或 β-blocker）</div></div></div>
+    <div class="qa"><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">穩定嗎？</div><div class="ans"><b>穩定</b>：沒有昏痛喘休克低血壓</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">心律？</div><div class="ans">規則窄 QRS → <b>PSVT</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">第一步處置？</div><div class="ans">O₂（SpO₂ 低才給）· IV · Monitor · EKG</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">第一線處置？</div><div class="ans"><b>迷走神經刺激</b>，如改良式 Valsalva → <b>adenosine 6 mg</b> 快推＋沖洗 → 12 mg</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">仍無效或復發？</div><div class="ans"><b>diltiazem</b> 或 <b>verapamil</b>（或 β-blocker）</div></div></div>
   </div>
   <div class="notes">一題一題掀：先讓學員回答再點開。重點：穩定 PSVT 的順序是迷走神經刺激 → adenosine → 長效房室結阻斷劑。</div>
 </section>
@@ -490,7 +472,7 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
   <h2>情境練習：Case 2</h2><div class="rule" style="margin-bottom:18px"></div>
   <div class="cols c46" style="gap:26px;align-items:start">
     <div class="card red"><div class="ecgbox"><canvas class="ecg" data-r="vt" data-h="130" data-sec="6" data-hr="180" data-lead=" "></canvas></div><p style="font-size:22px;margin-top:14px;line-height:1.55">68 歲男性，陳舊性心肌梗塞。BP 72/40，意識混亂、冒冷汗，摸得到脈搏。</p></div>
-    <div class="qa"><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">穩定嗎？</div><div class="ans"><b>不穩定</b>：低血壓＋意識改變</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">心律？</div><div class="ans">規則寬 QRS → 當 <b>VT</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">處置？</div><div class="ans">立即<b>同步整流 100 J</b>，可行時鎮靜，不可延誤</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">可以先推 adenosine 嗎？</div><div class="ans"><b>不行</b>：不穩定寬 QRS <span class="cor c3">3</span></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">整流後？</div><div class="ans">確認是否需<b>重新同步</b>；失去脈搏 → 心臟停止流程</div></div></div>
+    <div class="qa"><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">穩定嗎？</div><div class="ans"><b>不穩定</b>：低血壓＋意識改變</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">心律？</div><div class="ans">規則寬 QRS → 當 <b>VT</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">處置？</div><div class="ans">立即<b>同步整流 100 J</b>，可行時鎮靜，不可延誤</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">可以先推 adenosine 嗎？</div><div class="ans"><b>不行</b>：不穩定寬 QRS <span class="cor c3">3</span></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">整流後？</div><div class="ans">確認 <b>vital signs 與脈搏</b>；需要再整流時記得<b>重新按 SYNC</b>；考慮<b>抗心律不整藥物</b>、會診；失去脈搏 → 心臟停止流程</div></div></div>
   </div>
   <div class="notes">不穩定寬 QRS 一律先當 VT、立即同步整流。</div>
 </section>
@@ -500,9 +482,9 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
   <h2>情境練習：Case 3</h2><div class="rule" style="margin-bottom:18px"></div>
   <div class="cols c46" style="gap:26px;align-items:start">
     <div class="card navy"><div class="ecgbox"><canvas class="ecg" data-r="af_rvr" data-h="130" data-sec="6" data-hr="135" data-lead=" "></canvas></div><p style="font-size:22px;margin-top:14px;line-height:1.55">76 歲男性，HFrEF（EF 25%），喘 3 天。BP 108/70，兩側濕囉音。</p></div>
-    <div class="qa"><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">心律？</div><div class="ans">不規則窄 QRS → <b>AF 合併 RVR</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">可以給 diltiazem 嗎？</div><div class="ans"><b>不可以</b>：失代償心衰竭，ND-CCB、IV β-blocker <span class="cor c3">3 有害</span></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">速率控制用什麼？</div><div class="ans"><b>amiodarone</b> <span class="cor c2a">2a</span> 或 digoxin</div></div></div>
+    <div class="qa"><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">穩定嗎？</div><div class="ans"><b>不穩定</b>：喘、兩側濕囉音 → 急性心衰竭</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">第一步？</div><div class="ans">O₂ · IV · Monitor · EKG</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">心律？</div><div class="ans">不規則窄 QRS → <b>AF 合併 RVR</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">處置？</div><div class="ans"><b>同步整流 ≥ 200 J</b>，可行時先鎮靜</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">可以給 diltiazem 嗎？</div><div class="ans"><b>不可以</b>：失代償心衰竭，非雙氫吡啶類 CCB、IV β-blocker <span class="cor c3">3 有害</span></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">需要藥物控制速率時？</div><div class="ans"><b>amiodarone</b> <span class="cor c2a">2a</span> 或 digoxin</div></div></div>
   </div>
-  <div class="notes">單一重點：失代償心衰竭的 AF 合併 RVR，不能用負向收縮力的藥物控制速率。</div>
+  <div class="notes">先判斷穩定度：喘、肺水腫是急性心衰竭，屬於不穩定，同步整流。另一個重點：失代償心衰竭的 AF 合併 RVR，不能用負向收縮力的藥物控制速率。</div>
 </section>
 
 <section class="slide">
@@ -568,9 +550,9 @@ body.m #mcw > .ecgbox{position:sticky;top:0;z-index:3}body.m #mcw .mc-stgs{grid-
     <div class="card red"><h3>評估與不穩定</h3><ul class="dots sm"><li>心跳快是原因還是代償？竇性過速不電擊</li><li>五個危險徵候 → <b>同步整流</b>，清醒先鎮靜</li><li>AF / AFL 200 J，窄 QRS / 單型 VT 100 J，多型 VT 去顫</li></ul></div>
     <div class="card teal"><h3>規則窄 QRS</h3><ul class="dots sm"><li>迷走神經刺激（改良式 Valsalva）→ <b>adenosine 6 / 12 mg</b></li><li>無效 / 復發 → diltiazem、verapamil（或 β-blocker）</li><li>不要合併兩種長效房室結阻斷劑</li></ul></div>
     <div class="card navy"><h3>規則寬 QRS</h3><ul class="dots sm"><li>不確定就當 VT；verapamil / diltiazem 禁用</li><li>穩定、規則、單型可試 adenosine</li><li>procainamide、amiodarone、sotalol（2b）；無效 → 整流</li></ul></div>
-    <div class="card amber"><h3>不規則與多型</h3><ul class="dots sm"><li>AF：β-blocker / ND-CCB 控制速率，HF 用 amiodarone</li><li>&gt; 48 小時先抗凝再整流（除非不穩定）</li><li>早激發 AF：房室結阻斷劑與 IV amiodarone 都禁用</li><li>TdP：去顫＋鎂</li></ul></div>
+    <div class="card amber"><h3>不規則與多型</h3><ul class="dots sm"><li>AF：β-blocker / 非雙氫吡啶類 CCB 控制速率，HF 用 amiodarone</li><li>&gt; 48 小時先抗凝再整流（除非不穩定）</li><li>早激發 AF：房室結阻斷劑與 IV amiodarone 都禁用</li><li>TdP：去顫＋鎂</li></ul></div>
   </div>
-  <div class="notes">一句話收尾：三個問題：穩不穩定、寬或窄、規則不規則。答完就知道走哪一條路。講師對照（教材 vs 2025 AHA）：早激發型 AF 教材寫 amiodarone 可用，2025 IV amiodarone 與房室結阻斷劑同列 3: Harm；穩定 VT 教材 procainamide IIa、amiodarone IIb，2025 amiodarone、procainamide、sotalol 皆 2b；AF 速率控制 β-blocker / ND-CCB 教材 IIa，2025 為 1（無早激發），失代償心衰竭 3: Harm；AF 劑量 diltiazem 維持 5–10 mg/h（教材 5–15）、metoprolol 2.5–5 mg 最多 3 劑（教材 5 mg 到 15 mg）；多型 VT、QT 正常用鎂教材 IIb，2025 3: No Benefit；規則窄 QRS adenosine 教材不穩定時 IIb，2025 急性治療 1，不穩定仍以整流為 1；迷走神經刺激 1，改良式 Valsalva 約 50%（教材約 25%）；與指引一致：同步整流能量、adenosine 6 / 12 mg、寬 QRS 禁用 verapamil、TdP 用鎂、不穩定立即整流。縮寫：教材 Af＝心房顫動、AF＝心房撲動，本投影片用 AF / AFL。</div>
+  <div class="notes">一句話收尾：三個問題：穩不穩定、寬或窄、規則不規則。答完就知道走哪一條路。講師對照（教材 vs 2025 AHA）：早激發型 AF 教材寫 amiodarone 可用，2025 IV amiodarone 與房室結阻斷劑同列 3: Harm；穩定 VT 教材 procainamide IIa、amiodarone IIb，2025 amiodarone、procainamide、sotalol 皆 2b；AF 速率控制 β-blocker / 非雙氫吡啶類 CCB 教材 IIa，2025 為 1（無早激發），失代償心衰竭 3: Harm；AF 劑量 diltiazem 維持 5–10 mg/h（教材 5–15）、metoprolol 2.5–5 mg 最多 3 劑（教材 5 mg 到 15 mg）；多型 VT、QT 正常用鎂教材 IIb，2025 3: No Benefit；規則窄 QRS adenosine 教材不穩定時 IIb，2025 急性治療 1，不穩定仍以整流為 1；迷走神經刺激 1，改良式 Valsalva 約 50%（教材約 25%）；與指引一致：同步整流能量、adenosine 6 / 12 mg、寬 QRS 禁用 verapamil、TdP 用鎂、不穩定立即整流。縮寫：教材 Af＝心房顫動、AF＝心房撲動，本投影片用 AF / AFL。</div>
 </section>
 
 <section class="slide">
