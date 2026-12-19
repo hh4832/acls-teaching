@@ -150,7 +150,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <div class="kicker">流程 · 圖 7-2</div>
   <h2>流程圖：成人有脈搏心搏過速 <span class='tag new' style='font-size:16px'>2025</span></h2><div class="rule" style="margin-bottom:8px"></div>
   <svg class="flow" id="f72" viewBox="0 0 1440 650"></svg>
-  <div class="notes">依教材圖 7-2 重繪。① 心率 ≥ 150 且和臨床狀況不相符 → ② 支持處置，口訣「O₂、IV、Monitor、Vital signs、EKG」→ ③ 是否「不穩定」：心搏過速造成昏痛喘休克低血壓。是 → ④ 同步整流；規則窄 QRS 可先試 adenosine，但不可因此延誤電擊。否 → ⑤ QRS 寬不寬：寬（是）→ ⑥；窄（否）→ ⑦。⑦ 的迷走神經刺激與 adenosine 只用在規則的窄 QRS。任何時候治療無效 → ⑧。</div>
+  <div class="notes">依教材圖 7-2 重繪。① 先問是不是心律本身造成的問題：心率一般 ≥ 150；發燒、敗血症、脫水造成的代償性竇性心搏過速要處理原因，不是壓心率 → ② 支持處置，口訣「O₂、IV、Monitor、Vital signs、EKG」→ ③ 是否「不穩定」：心搏過速造成昏痛喘休克低血壓。是 → ④ 同步整流；規則窄 QRS 可先試 adenosine，但不可因此延誤電擊。否 → ⑤ QRS 寬不寬：寬（是）→ ⑥；窄（否）→ ⑦。⑦ 的迷走神經刺激與 adenosine 只用在規則的窄 QRS。任何時候治療無效 → ⑧。</div>
 </section>
 
 <!-- ============ 03 CARDIOVERSION ============ -->
@@ -580,7 +580,7 @@ body.m #mcw > .ecgbox{position:sticky;top:0;z-index:3}body.m #mcw .mc-stgs{grid-
 <script>
 /* 圖 7-2 成人有脈搏心搏過速 */
 flow("f72",[
- {x:6,y:20,w:300,h:110,t:"① 評估是否適合臨床狀況\n心率一般 ≥ 150 次/分",k:"navy",fs:21},
+ {x:6,y:20,w:300,h:110,t:"① 是否為心律造成的問題？\n心率一般 ≥ 150 次/分",k:"navy",fs:21},
  {x:6,y:175,w:300,h:260,t:"② 初始評估和支持處置\nO₂ · IV · Monitor\nVital signs · EKG\n視需要協助呼吸\n血氧過低才給氧",k:"key",fs:20},
  {x:356,y:210,w:280,h:190,t:"③ 是否「不穩定」？\n持續心搏過速造成\n昏痛喘休克低血壓",k:"dec",fs:20},
  {x:700,y:20,w:340,h:170,t:"④ 同步心臟整流\n可行時先給鎮靜\n規則窄 QRS：\n可先考慮 adenosine",k:"navy",fs:20},
