@@ -67,7 +67,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <div class="kicker">Contents · 目錄</div><h2>目錄</h2><div class="rule" style="margin-bottom:20px"></div>
   <div class="toc">
     <a class="toc-item" data-key="Chapter 一 · Assess" href="#"><span class="toc-no"></span><span class="toc-t">一｜評估</span><span class="toc-d">定義 → 昏痛喘休克低血壓 → 嚴重度看原因 → 寬窄 × 規則分類</span></a>
-    <a class="toc-item" data-key="Chapter 二 · Algorithm" href="#"><span class="toc-no"></span><span class="toc-t">二｜流程圖</span><span class="toc-d">圖 7-2：評估與支持 → 是否不穩定 → 寬 / 窄 → 處置</span></a>
+    <a class="toc-item" data-key="流程 · 圖 7-2" href="#"><span class="toc-no"></span><span class="toc-t">二｜流程圖</span><span class="toc-d">圖 7-2：評估與支持 → 是否不穩定 → 寬 / 窄 → 處置</span></a>
     <a class="toc-item" data-key="Chapter 三 · Cardioversion" href="#"><span class="toc-no"></span><span class="toc-t">三｜同步心臟整流</span><span class="toc-d">圖 7-3 能量、認識電擊器、導程與貼片、同步 vs 非同步</span></a>
     <a class="toc-item" data-key="Chapter 四 · Regular Narrow" href="#"><span class="toc-no"></span><span class="toc-t">四｜規則窄 QRS</span><span class="toc-d">竇性過速、PSVT、迷走神經刺激、adenosine、CCB / β-blocker</span></a>
     <a class="toc-item" data-key="Chapter 五 · Regular Wide" href="#"><span class="toc-no"></span><span class="toc-t">五｜規則寬 QRS</span><span class="toc-d">先當 VT、adenosine 鑑別、CCB 禁用、抗心律不整藥物</span></a>
@@ -141,11 +141,6 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 </section>
 
 <!-- ============ 02 ALGORITHM ============ -->
-<section class="slide divider">
-  <div class="kicker" style="position:absolute;left:84px;top:64px">Chapter 二 · Algorithm</div>
-  <div class="big"><div class="no">02</div><h2>成人有脈搏心搏過速流程圖</h2><p>圖 7-2 · 2025 年更新</p></div>
-</section>
-
 <section class="slide">
   <div class="kicker">流程 · 圖 7-2</div>
   <h2>流程圖：成人有脈搏心搏過速 <span class='tag new' style='font-size:16px'>2025</span></h2><div class="rule" style="margin-bottom:8px"></div>
@@ -186,11 +181,17 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <style>.dv figure{margin:0;text-align:center}.dv img{display:block;border-radius:10px;border:1px solid #e3dfd6;background:#fff}.dv figcaption{font-size:15px}
 body.m .dv{flex-wrap:wrap}body.m .dv img{width:100%;height:auto!important}</style>
   <div class="dv" style="display:flex;gap:22px;justify-content:center;align-items:flex-end">
-    <figure><img src="../ch06-cardiac-arrest/img/defib-nihonkohden.webp" alt="Nihon Kohden cardiolife 去顫器" style="height:340px"><figcaption class="muted">Nihon Kohden cardiolife</figcaption></figure>
-    <figure><img src="../ch06-cardiac-arrest/img/defib-philips.webp" alt="Philips HeartStart XL 去顫器" style="height:340px"><figcaption class="muted">Philips HeartStart XL</figcaption></figure>
+    <figure><img src="../ch06-cardiac-arrest/img/defib-nihonkohden.webp" alt="Nihon Kohden cardiolife 去顫器" style="height:300px"><figcaption class="muted">Nihon Kohden cardiolife</figcaption></figure>
+    <figure><img src="../ch06-cardiac-arrest/img/defib-philips.webp" alt="Philips HeartStart XL 去顫器" style="height:300px"><figcaption class="muted">Philips HeartStart XL</figcaption></figure>
   </div>
-  <div class="dv" style="margin-top:22px"><figure><img src="img/defib-functions.webp" alt="電擊器四大功能：Monitor、去顫電擊／同步整流、AED、TCP" style="height:280px;margin:0 auto"></figure></div>
-  <div class="notes">院內電擊器廠牌、型號很多，旋鈕位置和按鍵名稱各不相同，但功能不外乎這四個：Monitor 監視心律；去顫（無脈搏 VF / pVT）與同步整流（有脈搏的不穩定心搏過速）；AED 模式自動分析；TCP 經皮節律器（心搏過緩）。上課前先讓學員找到自己單位那台的：監視模式、能量旋鈕、SYNC 鍵、充電鍵、放電鍵。</div>
+  <table class="tight" style="margin-top:24px">
+    <tr><th style="width:26%">功能</th><th>什麼時候用</th></tr>
+    <tr><td><b>Monitor 監視</b></td><td>接上導程看心律，是每一步判讀的基礎</td></tr>
+    <tr><td><b>去顫 / 同步整流</b></td><td>無脈搏 VF / pVT 去顫；有脈搏的不穩定心搏過速同步整流</td></tr>
+    <tr><td><b>AED 模式</b></td><td>機器自動分析、提示是否電擊</td></tr>
+    <tr><td><b>TCP 經皮節律器</b></td><td>有症狀的心搏過緩（見心搏過緩篇）</td></tr>
+  </table>
+  <div class="notes">院內電擊器廠牌、型號很多，旋鈕位置和按鍵名稱各不相同，但功能不外乎表上這四個。上課前先讓學員找到自己單位那台的：監視模式、能量旋鈕、SYNC 鍵、充電鍵、放電鍵。</div>
 </section>
 
 <section class="slide">
@@ -309,9 +310,9 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
   <div class="kicker">規則窄 · CCB 與 β-blocker</div>
   <h2>使用 CCB 或 β-blocker 的時機</h2><div class="rule" style="margin-bottom:16px"></div>
   <div class="cols c3" style="gap:16px;margin-bottom:16px">
-    <div class="callout ok" style="padding:10px 18px"><span class="h">時機 ①</span><b>adenosine 無效</b></div>
-    <div class="callout ok" style="padding:10px 18px"><span class="h">時機 ②</span>轉回竇性後<b>復發</b></div>
-    <div class="callout ok" style="padding:10px 18px"><span class="h">時機 ③</span><b>其他 SVT</b>：需要控制心室速率</div>
+    <div class="callout ok" style="padding:12px 18px;font-size:22px;display:flex;align-items:center;gap:12px"><b style="font-size:34px;color:var(--teal);line-height:1">①</b><span><b>adenosine 無效</b></span></div>
+    <div class="callout ok" style="padding:12px 18px;font-size:22px;display:flex;align-items:center;gap:12px"><b style="font-size:34px;color:var(--teal);line-height:1">②</b><span>轉回竇性後<b>復發</b></span></div>
+    <div class="callout ok" style="padding:12px 18px;font-size:22px;display:flex;align-items:center;gap:12px"><b style="font-size:34px;color:var(--teal);line-height:1">③</b><span><b>其他 SVT</b>：需要控制心室速率</span></div>
   </div>
   <table class="tight">
     <tr><th style="width:24%">藥物</th><th>PSVT 劑量（教材）</th></tr>
@@ -334,7 +335,7 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
   <h2>寬 QRS：不穩定就當 VT，立刻整流</h2><div class="rule" style="margin-bottom:18px"></div>
   <div class="cols c46" style="gap:24px;align-items:start">
     <div><div class="ecgbox"><canvas class="ecg" data-r="vt" data-h="160" data-sec="6" data-hr="180" data-label="單型 VT"></canvas></div>
-      <div class="card" style="margin-top:16px"><h3>QRS ≥ 0.12 秒的常見原因</h3><ul class="dots sm"><li>VT（或 VF）</li><li>SVT 合併變異傳導</li><li>早激發型心搏過速（副傳導路徑）</li><li>心室節律器心律</li></ul></div></div>
+      <div class="card" style="margin-top:16px"><h3>QRS ≥ 0.12 秒的鑑別</h3><ul class="dots sm"><li>VT（或 VF）</li><li>SVT 合併變異傳導</li><li>早激發型心搏過速（副傳導路徑）</li><li>心室節律器心律</li></ul></div></div>
     <div class="card navy"><h3>三個步驟</h3><ul class="dots sm">
       <li><b>① 穩定還是不穩定？</b>不穩定 → 假設為 <b>VT</b>，立即同步整流 <span class="cor c1">1</span></li>
       <li><b>② 儘早 12 導程</b>評估心律，考慮會診專家；任何時候變不穩定 → 同步整流；變 VF 或多型 VT → 去顫</li>
@@ -373,7 +374,7 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
     <tr><td><b>Procainamide</b><br><span class="muted" style="font-size:16px">台灣沒有</span></td><td class="dose">20–50 mg/min（或每 5 分鐘 100 mg）<br>維持 1–4 mg/min</td><td>研究顯示終止穩定單型 VT 優於 lidocaine；QT 延長、心衰竭避免</td></tr>
     <tr><td><b>Amiodarone</b></td><td class="dose">150 mg 給 10 分鐘，可重複<br>1 mg/min × 6 h → 0.5 mg/min × 18 h</td><td>冠心症合併心室功能不良者有效；最大 2.2 g/天；高劑量增加低血壓</td></tr>
     <tr><td><b>Sotalol</b></td><td class="dose">100 mg（1.5 mg/kg）給 5 分鐘</td><td>2025 與 procainamide、amiodarone 並列；QT 延長避免（劑量依 2020 流程圖）</td></tr>
-    <tr><td><b>β-blocker</b></td><td>—</td><td>可考慮作為<b>輔助治療</b>；兒茶酚胺敏感型多型 VT（<b>CPVT</b>）</td></tr>
+    <tr><td><b>β-blocker</b></td><td class="dose">esmolol：500 mcg/kg IV 1 分鐘，之後 50 mcg/kg/min 點滴</td><td>可考慮作為<b>輔助治療</b>；兒茶酚胺敏感型多型 VT（<b>CPVT</b>）</td></tr>
     <tr><td><b>Lidocaine</b></td><td class="dose">1–1.5 mg/kg，每 5–10 分鐘 0.5–0.75 mg/kg，最多 3 mg/kg；維持 1–4 mg/min</td><td>二線；2025 無正式建議，對穩定 VT 的效益不明確</td></tr>
   </table>
   <div class="callout ok" style="margin-top:16px"><span class="h">藥物無效</span>考慮<b>同步整流</b> <span class="cor c1">1</span> 或會診專家。</div>
@@ -403,10 +404,10 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
 
 <section class="slide">
   <div class="kicker">不規則 · 速率控制</div>
-  <h2>速率控制：β-blocker 或非雙氫吡啶類鈣離子阻斷劑 <span class="cor c1">1</span></h2><div class="rule" style="margin-bottom:14px"></div>
+  <h2>速率控制：β-blocker 或非雙氫吡啶類 CCB（non-DHP） <span class="cor c1">1</span></h2><div class="rule" style="margin-bottom:14px"></div>
   <table class="tight">
     <tr><th style="width:17%">藥物</th><th style="width:33%">起始</th><th style="width:24%">維持</th><th>COR / 注意</th></tr>
-    <tr><td><b>Diltiazem</b></td><td class="dose">0.25 mg/kg IV 2 分鐘</td><td class="dose">5–10 mg/h</td><td rowspan="2"><span class="cor c1">1</span>（無早激發）；非雙氫吡啶類 CCB（nondihydropyridine），負向收縮力，HFpEF 較能耐受</td></tr>
+    <tr><td><b>Diltiazem</b></td><td class="dose">0.25 mg/kg IV 2 分鐘</td><td class="dose">5–10 mg/h</td><td rowspan="2"><span class="cor c1">1</span>（無早激發）；非雙氫吡啶類鈣離子阻斷劑（non-DHP），負向收縮力，HFpEF 較能耐受</td></tr>
     <tr><td><b>Verapamil</b></td><td class="dose">0.075–0.15 mg/kg IV 2 分鐘</td><td class="dose">0.005 mg/kg/min</td></tr>
     <tr><td><b>Metoprolol</b></td><td class="dose">2.5–5 mg IV 2 分鐘，最多 3 劑</td><td>—</td><td rowspan="3"><span class="cor c1">1</span>（無早激發）；心肌病變可安全使用，失代償者可能有害</td></tr>
     <tr><td><b>Esmolol</b></td><td class="dose">500 mcg/kg IV 1 分鐘</td><td class="dose">50–300 mcg/kg/min</td></tr>
@@ -434,7 +435,7 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
   <div class="kicker">不規則 · 多型 VT</div>
   <h2>多型 VT：立即去顫，再看 QT</h2><div class="rule" style="margin-bottom:16px"></div>
   <div class="cols c2" style="gap:20px">
-    <div class="ecgbox"><canvas class="ecg" data-r="tdp_sls" data-h="140" data-sec="8" data-hr="255" data-label="TdP：長 QT ＋ 短-長-短起始"></canvas></div>
+    <div class="ecgbox"><canvas class="ecg" data-r="tdp_sls" data-h="140" data-sec="10" data-hr="55" data-hrseq="0:55,4.5:255,8.6:55" data-label="TdP：長 QT ＋ 短-長-短起始"></canvas></div>
     <div class="callout red"><span class="h">持續性多型 VT</span>一律視為不穩定，<b>立即非同步電擊</b> <span class="cor c1">1</span>，如同 VF 治療；延遲電擊會讓預後變差。</div>
   </div>
   <div class="cols c2" style="gap:22px;margin-top:18px">
@@ -482,7 +483,7 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
   <h2>情境練習：Case 3</h2><div class="rule" style="margin-bottom:18px"></div>
   <div class="cols c46" style="gap:26px;align-items:start">
     <div class="card navy"><div class="ecgbox"><canvas class="ecg" data-r="af_rvr" data-h="130" data-sec="6" data-hr="135" data-lead=" "></canvas></div><p style="font-size:22px;margin-top:14px;line-height:1.55">76 歲男性，HFrEF（EF 25%），喘 3 天。BP 108/70，兩側濕囉音。</p></div>
-    <div class="qa"><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">穩定嗎？</div><div class="ans"><b>不穩定</b>：喘、兩側濕囉音 → 急性心衰竭</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">第一步？</div><div class="ans">O₂ · IV · Monitor · EKG</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">心律？</div><div class="ans">不規則窄 QRS → <b>AF 合併 RVR</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">處置？</div><div class="ans"><b>同步整流 ≥ 200 J</b>，可行時先鎮靜</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">可以給 diltiazem 嗎？</div><div class="ans"><b>不可以</b>：失代償心衰竭，非雙氫吡啶類 CCB、IV β-blocker <span class="cor c3">3 有害</span></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">需要藥物控制速率時？</div><div class="ans"><b>amiodarone</b> <span class="cor c2a">2a</span> 或 digoxin</div></div></div>
+    <div class="qa"><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">穩定嗎？</div><div class="ans"><b>不穩定</b>：喘、兩側濕囉音 → 急性心衰竭</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">第一步？</div><div class="ans">O₂ · IV · Monitor · EKG</div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">心律？</div><div class="ans">不規則窄 QRS → <b>AF 合併 RVR</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">處置？</div><div class="ans"><b>同步整流 ≥ 200 J</b>；整流前<b>鎮靜</b>、給 <b>heparin</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">可以給 diltiazem 嗎？</div><div class="ans"><b>不可以</b>：失代償心衰竭，非雙氫吡啶類 CCB、IV β-blocker <span class="cor c3">3 有害</span></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">需要藥物控制速率時？</div><div class="ans"><b>amiodarone</b> <span class="cor c2a">2a</span> 或 digoxin</div></div></div>
   </div>
   <div class="notes">先判斷穩定度：喘、肺水腫是急性心衰竭，屬於不穩定，同步整流。另一個重點：失代償心衰竭的 AF 合併 RVR，不能用負向收縮力的藥物控制速率。</div>
 </section>
@@ -491,8 +492,8 @@ body.m .pad{flex-wrap:wrap}body.m .pad img{width:100%;height:auto!important}</st
   <div class="kicker">小站教學 · 情境練習</div>
   <h2>情境練習：Case 4</h2><div class="rule" style="margin-bottom:18px"></div>
   <div class="cols c46" style="gap:26px;align-items:start">
-    <div class="card amber"><div class="ecgbox"><canvas class="ecg" data-r="tdp_sls" data-h="130" data-sec="6" data-hr="255" data-lead=" "></canvas></div><p style="font-size:22px;margin-top:14px;line-height:1.55">55 歲女性，服用多種 QT 延長藥物，腹瀉 3 天。陣發性多型 VT 自行停止，竇性時 QTc 610 ms，K 2.8。</p></div>
-    <div class="qa"><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">心律？</div><div class="ans">長 QT 合併 <b>Torsades de pointes</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">持續發作時？</div><div class="ans">立即<b>非同步電擊</b>（去顫） <span class="cor c1">1</span></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">藥物？</div><div class="ans"><b>magnesium 1–2 g IV</b> <span class="cor c2b">2b</span></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">針對原因？</div><div class="ans">停用 QT 延長藥物、<b>補鉀</b>；心搏過緩依賴 → 節律器或 isoproterenol</div></div></div>
+    <div class="card amber"><div class="ecgbox"><canvas class="ecg" data-r="tdp_sls" data-h="130" data-sec="10" data-hr="55" data-hrseq="0:55,4.5:255,8.6:55" data-lead=" "></canvas></div><p style="font-size:22px;margin-top:14px;line-height:1.55">55 歲女性，服用多種 QT 延長藥物，腹瀉 3 天。陣發性多型 VT 自行停止，竇性時 QTc 610 ms，K 2.8。</p></div>
+    <div class="qa"><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">心律？</div><div class="ans">長 QT 合併 <b>Torsades de pointes</b></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">持續發作時？</div><div class="ans">立即<b>非同步電擊</b>（去顫） <span class="cor c1">1</span></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">藥物？</div><div class="ans"><b>magnesium 1–2 g IV</b> <span class="cor c2b">2b</span></div></div><div class="reveal"><span class="hint">▶ 點擊</span><div class="q">針對原因？</div><div class="ans">停用 QT 延長藥物、<b>補鉀</b></div></div></div>
   </div>
   <div class="notes">TdP 一定是多型 VT，但多型 VT 不一定是 TdP，要看竇性心律時有沒有 QT 延長。</div>
 </section>
@@ -529,7 +530,7 @@ body.m #mcw > .ecgbox{position:sticky;top:0;z-index:3}body.m #mcw .mc-stgs{grid-
   <div id="mcw">
   <button type="button" class="mc-reset">↺ 重新開始</button>
   <div class="ecgbox"><canvas class="ecg" id="mc" data-r="asystole" data-hr="---" data-h="150" data-sec="7"></canvas></div>
-  <div class="mc-stgs"><div class="mc-stg" data-i="0"><div class="mc-cover"><b>① 到院</b><span>點擊掀開</span></div><div class="mc-body"><h4>① 到院</h4><div class="mc-q"><p class="mc-sc">58 歲男性，<b>心悸、胸悶</b> 2 小時，自己走進急診。</p></div><button type="button" class="mc-showa">建議動作 ▼</button><div class="mc-a"><ul class="mc-tasks"><li class="mc-tk">O₂（SpO₂ 低才給）· IV · Monitor · EKG</li><li class="mc-tk">評估是否不穩定：昏痛喘休克低血壓</li></ul></div></div></div><div class="mc-stg" data-i="1"><div class="mc-cover"><b>② 第一次心律</b><span>點擊掀開</span></div><div class="mc-body"><h4>② 第一次心律</h4><div class="mc-q"><button type="button" class="mc-rhy" data-r="afl21" data-hr="150">心律？<em>↑ 看監視器判讀</em></button><button type="button" class="mc-rhy mc-pulse">血壓？<em>128/80，意識清楚</em></button></div><button type="button" class="mc-showa">建議動作 ▼</button><div class="mc-a"><ul class="mc-tasks"><li class="mc-tk">判讀：<b>規則窄 QRS</b>，心率 150</li><li class="mc-tk"><b>穩定</b></li><li class="mc-tk"><b>迷走神經刺激</b>（改良式 Valsalva）</li></ul></div></div></div><div class="mc-stg" data-i="2"><div class="mc-cover"><b>③ 處理心律</b><span>點擊掀開</span></div><div class="mc-body"><h4>③ 處理心律</h4><div class="mc-q"><p class="mc-sc">迷走神經刺激無效。</p><button type="button" class="mc-rhy" data-r="afl_reveal" data-hr="150">Adenosine 6 mg 後？<em>↑ 看監視器判讀</em></button></div><button type="button" class="mc-showa">建議動作 ▼</button><div class="mc-a"><ul class="mc-tasks"><li class="mc-tk">判讀：露出<b>鋸齒波</b> → <b>AFL 2：1</b></li><li class="mc-tk">adenosine 只能暫時減慢，不會終止</li><li class="mc-tk">改<b>速率控制</b>：diltiazem 或 β-blocker</li></ul></div></div></div><div class="mc-stg" data-i="3"><div class="mc-cover"><b>④ 病情變化</b><span>點擊掀開</span></div><div class="mc-body"><h4>④ 病情變化</h4><div class="mc-q"><p class="mc-sc">給 diltiazem 後 10 分鐘。</p><button type="button" class="mc-rhy" data-r="afl21" data-hr="150">心律？<em>↑ 看監視器判讀</em></button><button type="button" class="mc-rhy mc-pulse">血壓？<em>78/46，冒冷汗、意識變差</em></button><button type="button" class="mc-rhy" data-r="nsr" data-hr="75">整流後？<em>↑ 看監視器判讀</em></button></div><button type="button" class="mc-showa">建議動作 ▼</button><div class="mc-a"><ul class="mc-tasks"><li class="mc-tk">判讀：<b>不穩定</b></li><li class="mc-tk">可行時鎮靜；按 <b>SYNC</b>，確認標記</li><li class="mc-tk"><b>同步整流 200 J</b></li><li class="mc-tk">整流後轉為<b>竇性心律</b></li></ul></div></div></div><div class="mc-stg" data-i="4"><div class="mc-cover"><b>⑤ 治療根本原因</b><span>點擊掀開</span></div><div class="mc-body"><h4>⑤ 治療根本原因</h4><div class="mc-q"><button type="button" class="mc-rhy mc-pulse">Hx ›<em>高血壓、睡眠呼吸中止；昨晚大量飲酒</em></button><button type="button" class="mc-rhy mc-pulse">PE ›<em>無肺水腫，甲狀腺不腫大</em></button><button type="button" class="mc-rhy mc-pulse">Lab ›<em>K 3.3，Mg 1.6，TSH 正常</em></button></div><button type="button" class="mc-showa">建議動作 ▼</button><div class="mc-a"><ul class="mc-tasks"><li class="mc-tk">補鉀、補鎂</li><li class="mc-tk">評估<b>抗凝</b>與血栓風險（AFL 同 AF）</li><li class="mc-tk">會診心臟科</li><li class="mc-tk">衛教：飲酒、睡眠呼吸中止</li></ul></div></div></div></div>
+  <div class="mc-stgs"><div class="mc-stg" data-i="0"><div class="mc-cover"><b>① 到院</b><span>點擊掀開</span></div><div class="mc-body"><h4>① 到院</h4><div class="mc-q"><p class="mc-sc">58 歲男性，<b>心悸、胸悶</b>，確定 <b>2 小時前</b>開始，自己走進急診。</p></div><button type="button" class="mc-showa">建議動作 ▼</button><div class="mc-a"><ul class="mc-tasks"><li class="mc-tk">O₂（SpO₂ 低才給）· IV · Monitor · EKG</li><li class="mc-tk">評估是否不穩定：昏痛喘休克低血壓</li></ul></div></div></div><div class="mc-stg" data-i="1"><div class="mc-cover"><b>② 第一次心律</b><span>點擊掀開</span></div><div class="mc-body"><h4>② 第一次心律</h4><div class="mc-q"><button type="button" class="mc-rhy" data-r="afl21" data-hr="150">心律？<em>↑ 看監視器判讀</em></button><button type="button" class="mc-rhy mc-pulse">血壓？<em>128/80，意識清楚</em></button></div><button type="button" class="mc-showa">建議動作 ▼</button><div class="mc-a"><ul class="mc-tasks"><li class="mc-tk">判讀：<b>規則窄 QRS</b>，心率 150</li><li class="mc-tk"><b>穩定</b></li><li class="mc-tk"><b>迷走神經刺激</b>（改良式 Valsalva）</li></ul></div></div></div><div class="mc-stg" data-i="2"><div class="mc-cover"><b>③ 處理心律</b><span>點擊掀開</span></div><div class="mc-body"><h4>③ 處理心律</h4><div class="mc-q"><p class="mc-sc">迷走神經刺激無效。</p><button type="button" class="mc-rhy" data-r="afl_reveal" data-hr="150">Adenosine 6 mg 後？<em>↑ 看監視器判讀</em></button></div><button type="button" class="mc-showa">建議動作 ▼</button><div class="mc-a"><ul class="mc-tasks"><li class="mc-tk">判讀：露出<b>鋸齒波</b> → <b>AFL 2：1</b></li><li class="mc-tk">adenosine 只能暫時減慢，不會終止</li><li class="mc-tk">改<b>速率控制</b>：diltiazem 或 β-blocker</li></ul></div></div></div><div class="mc-stg" data-i="3"><div class="mc-cover"><b>④ 病情變化</b><span>點擊掀開</span></div><div class="mc-body"><h4>④ 病情變化</h4><div class="mc-q"><p class="mc-sc">給 diltiazem 後 10 分鐘。</p><button type="button" class="mc-rhy" data-r="afl21" data-hr="150">心律？<em>↑ 看監視器判讀</em></button><button type="button" class="mc-rhy mc-pulse">血壓？<em>78/46，冒冷汗、意識變差</em></button><button type="button" class="mc-rhy" data-r="nsr" data-hr="75">整流後？<em>↑ 看監視器判讀</em></button></div><button type="button" class="mc-showa">建議動作 ▼</button><div class="mc-a"><ul class="mc-tasks"><li class="mc-tk">判讀：<b>不穩定</b></li><li class="mc-tk">可行時鎮靜；按 <b>SYNC</b>，確認標記</li><li class="mc-tk">不穩定、確定發作 &lt; 48 小時 → 直接<b>同步整流 200 J</b></li><li class="mc-tk">整流後轉為<b>竇性心律</b></li></ul></div></div></div><div class="mc-stg" data-i="4"><div class="mc-cover"><b>⑤ 治療根本原因</b><span>點擊掀開</span></div><div class="mc-body"><h4>⑤ 治療根本原因</h4><div class="mc-q"><button type="button" class="mc-rhy mc-pulse">Hx ›<em>無過去病史；昨晚大量飲酒</em></button><button type="button" class="mc-rhy mc-pulse">PE ›<em>無肺水腫，甲狀腺不腫大</em></button><button type="button" class="mc-rhy mc-pulse">Lab ›<em>K 3.1，TSH 正常</em></button></div><button type="button" class="mc-showa">建議動作 ▼</button><div class="mc-a"><ul class="mc-tasks"><li class="mc-tk">補鉀</li><li class="mc-tk">注意<b>抗血栓</b>：整流前後依血栓風險評估抗凝（AFL 同 AF）</li><li class="mc-tk">會診心臟科</li><li class="mc-tk">衛教：飲酒</li></ul></div></div></div></div>
   </div>
   <script>
   (function(){const w=document.getElementById("mcw"),c=document.getElementById("mc");

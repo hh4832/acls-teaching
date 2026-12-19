@@ -64,7 +64,7 @@ const R={
   afl_var:()=>{const fw=.2,seq=[2,3,5,2,4,3,6,2,3,4],L=fw*seq.reduce((x,y)=>x+y,0),a=arr(L);let k=0;seq.forEach(n=>{N(a,k*fw+.07,n*fw,{noT:n<3,tAmp:.15});k+=n});flutter(a);return a},
   af_rvr:()=>afib(.46,.3,8,3),
   af_wpw:()=>{const L=8,a=arr(L),r=rng(41),rrs=irregular(.27,.42,L,41);let t=0; // pre-excited AF: very fast, irregular, wide QRS of varying shape
-    rrs.forEach(rr=>{if(r()<.18)N(a,t,rr,{amp:.85,noT:true});else{const k=.65+.65*r();QM(t+.05);G(a,t,t+.05,.02+.014*r(),1.15*k);G(a,t,t+.11,.024,-.35*k);G(a,t,t+.19,.045,-.22*k)}t+=rr});
+    rrs.forEach(rr=>{const k=.65+.65*r();QM(t+.05);G(a,t,t+.05,.022+.012*r(),1.15*k);G(a,t,t+.11,.024,-.35*k);G(a,t,t+.19,.045,-.22*k);t+=rr}); // all pre-excited, no narrow beats
     fib(a,.02,5,8,4,42);noise(a,.012,43);return a},
   af_irr:()=>afib(.45,.48,8,13), // AF with RVR, more visibly irregular RR (classification slide)
   af_mvr:()=>afib(.75,.35,9,5),
