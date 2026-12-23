@@ -6,6 +6,7 @@ ACLS 講師教學用的 HTML 投影片，依教科書章節整理，逐項對照
 
 | 章節 | 資料夾 | 線上播放 |
 |---|---|---|
+| 第 1–2 章 課程開場 | [`ch01-intro/`](ch01-intro/) | https://hh4832.github.io/acls-teaching/ch01-intro/ |
 | 第 3 章 成人基本救命術（BLS） | [`ch03-bls/`](ch03-bls/) | https://hh4832.github.io/acls-teaching/ch03-bls/ |
 | 第 4 章 呼吸道、呼吸動力的處置及氧氣治療 | [`ch04-airway/`](ch04-airway/) | https://hh4832.github.io/acls-teaching/ch04-airway/ |
 | 第 5 章 重要危急心電圖判讀 | [`ch05-ecg/`](ch05-ecg/) | https://hh4832.github.io/acls-teaching/ch05-ecg/ |
