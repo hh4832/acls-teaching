@@ -54,6 +54,9 @@
 .ev .card p{font-size:19px;line-height:1.5;margin:10px 0 0}
 .ev .stat{font-size:60px}
 body.m .why{grid-template-columns:1fr}
+.tor th,.tor td{font-size:17px}
+.tor .c{text-align:center}
+.tor tr.who td{background:#fbecec;font-size:16px;line-height:1.5}
 body.m .toc,body.m .k4,body.m .chain,body.m .map{grid-template-columns:1fr}
 body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 </style>
@@ -340,12 +343,20 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 <section class="slide">
   <div class="kicker">系統性評估 · 開始與終止</div>
   <h2>何時開始、何時終止急救</h2><div class="rule" style="margin-bottom:18px"></div>
-  <div class="cols c2" style="gap:24px;align-items:start">
-    <div class="card navy"><h3>開始：沒有呼吸、脈搏就開始</h3><ul class="dots sm"><li>除非：身首異處、身體肢解、屍斑、屍僵</li><li>瞳孔放大、對光無反應<b>不是</b>不急救的理由</li><li>「急救 30 分鐘沒恢復就宣布死亡」<b>沒有科學證據</b></li></ul></div>
-    <div class="card red"><h3>終止：沒有單一指標</h3><ul class="dots sm"><li>院外依急救層級使用 BLS / ALS 終止急救規則；2025 提出<b>通用終止急救規則</b></li><li>已插管：ALS 急救 20 分鐘後 ETCO₂ ≤ 10 mmHg 可作為<b>多項因素之一</b></li><li>低體溫、懷孕、兒童：延長急救，不套用一般規則</li></ul></div>
+  <div class="cols" style="grid-template-columns:1fr 1.75fr;gap:24px;align-items:stretch">
+    <div class="card navy"><h3>開始：沒有呼吸、脈搏就開始</h3><ul class="dots sm"><li>除非：身首異處、身體肢解、屍斑、屍僵</li><li>瞳孔放大、對光無反應<b>不是</b>不急救的理由</li><li>「急救 30 分鐘沒恢復就宣布死亡」<b>沒有科學證據</b></li></ul><h3 style="margin-top:22px;color:var(--red)">終止規則不要套用</h3><ul class="dots sm"><li>院內心臟停止</li><li>藥物過量、外傷</li><li>規則沒有在這些族群驗證過</li></ul></div>
+    <div class="card red"><h3>終止：院外終止急救規則 <small class="muted" style="font-size:17px;font-weight:500">全部符合才考慮終止</small></h3>
+      <table class="tight tor"><tr><th style="width:38%">條件</th><th class="c">BLS / 通用規則</th><th class="c">ALS 規則</th></tr>
+        <tr><td>非 EMS 人員目擊</td><td class="c">✓</td><td class="c">✓</td></tr>
+        <tr><td>沒有電擊</td><td class="c">✓</td><td class="c">✓</td></tr>
+        <tr><td>運送前沒有 ROSC</td><td class="c">✓</td><td class="c">✓（現場完整 ALS 後）</td></tr>
+        <tr><td>沒有旁人目擊</td><td class="c muted">—</td><td class="c">✓</td></tr>
+        <tr><td>沒有旁救者 CPR</td><td class="c muted">—</td><td class="c">✓</td></tr>
+        <tr class="who"><td>誰使用</td><td class="c">BLS 單位 <span class="cor c1">1</span><br>分層系統用<b>通用規則</b> <span class="cor c2a">2a</span></td><td class="c">ALS 單位 <span class="cor c2a">2a</span></td></tr>
+      </table></div>
   </div>
-  <div class="callout" style="margin-top:20px"><span class="h">2025</span>終止急救納入照護系統，不只是醫師個人決定；更重視<b>家屬溝通</b>與<b>團隊事後檢討</b>。</div>
-  <div class="notes">ETCO₂ 的細節（未插管不可用特定數值決定終止，3 有害）在第 6 章 ETCO₂ 頁。院外終止急救規則：BLS 規則是沒有 EMS 目擊、沒有電擊、沒有 ROSC；ALS 規則再加上沒有旁救者 CPR、現場完整 ALS 後仍無 ROSC。</div>
+  <div class="callout" style="margin-top:20px"><span class="h">ETCO₂</span>已插管 ALS 20 分鐘後仍 ≤ 10 mmHg：多項因素之一 <span class="cor c2b">2b</span>；未插管不可用特定數值決定終止 <span class="cor c3">3</span>。</div>
+  <div class="notes">2025 Part 9 依救護人員的執業範圍選規則：只有 BLS 的單位（first responder / EMT）在 ALS 無法到場或會明顯延遲時用 BLS 規則（1, B-NR）；ALS 單位用 ALS 規則（2a, B-NR）；BLS 與 ALS 分層的系統用通用終止急救規則 UTOR（2a, B-NR）。UTOR 的條件與 BLS 規則相同：非 EMS 目擊、沒有電擊、沒有 ROSC。ALS 規則再加上沒有旁人目擊、沒有旁救者 CPR，且現場完整 ALS 後仍無 ROSC。三條都符合才考慮終止，任一條不符合就繼續急救並考慮後送。規則不適用於沒有驗證過的族群：藥物過量、外傷、院內心臟停止。ETCO₂：已插管 20 分鐘 ALS 後仍無法 &gt; 10 mmHg 可作為多項因素之一（2b, C-LD）；未插管不可用特定數值作為終止依據（3: Harm, C-EO）；晚期單獨 ETCO₂ &gt; 20 也不應單獨作為繼續的理由。細節見第 6 章 ETCO₂ 頁。「開始」欄依教材第 2 章。</div>
 </section>
 
 <!-- ============ 04 TEAM ============ -->
