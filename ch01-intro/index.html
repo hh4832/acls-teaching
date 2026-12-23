@@ -35,6 +35,11 @@
 .map a b{display:block;font-size:21px;color:var(--navy)}
 .map a em{font-style:normal;font-size:17px;color:var(--muted)}
 .map a.todo{border-left-color:var(--line);opacity:.7}
+.day tr.lec td{background:#eef2f9}
+.day tr.exam td{background:#fbecec}
+.st{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.st span{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px;padding:3px 10px;font-size:17px;line-height:1.35}
+.exam .st span{border-left-color:var(--red)}
 body.m .toc,body.m .k4,body.m .chain,body.m .map{grid-template-columns:1fr}
 body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 </style>
@@ -48,17 +53,17 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <div class="inner">
     <div class="kicker">ACLS Instructor · Chapter 1–2</div>
     <h1>ACLS 課程開場<br><span style="font-size:58px;font-weight:500;color:#c8d3ea">Course Introduction &amp; Universal Algorithm</span></h1>
-    <p class="sub" style="margin-top:28px;font-size:30px;color:#fff;font-weight:700">講師：台北市立聯合醫院陽明院區　急診主治醫師 懷顥</p>
+    <p class="sub" style="margin-top:28px;font-size:30px;color:#fff;font-weight:700">Provider 兩天課程 · Renewal 再認證課程</p>
   </div>
   <div class="meta">原著章節：胡勝川、楊久滕〈第 1 章 2025 年 CPR 和 ECC 指導原則更新之處〉〈第 2 章 急救概論（系統性評估處置及高效能團隊）〉｜依 2025 AHA CPR &amp; ECC 指引逐項核對</div>
-  <div class="notes">這份是兩天課程第一堂「Course Introduction and Universal Algorithm」用的投影片，整合教材第 1 章（2025 指引更新）與第 2 章（系統性評估與高效能團隊）。各主題的細節在各章投影片，這裡只講整體架構，並告訴學員之後在哪一堂、哪一站會再深入。</div>
+  <div class="notes">這份是 Provider 兩天課程第一堂「Course Introduction and Universal Algorithm」用的投影片；Renewal 再認證課程的開場（ACLS aims &amp; key principles &amp; Universal Algorithm，30 分鐘）也可以用，挑重點講，整合教材第 1 章（2025 指引更新）與第 2 章（系統性評估與高效能團隊）。各主題的細節在各章投影片，這裡只講整體架構，並告訴學員之後在哪一堂、哪一站會再深入。</div>
 </section>
 
 <!-- ============ TOC ============ -->
 <section class="slide">
   <div class="kicker">Contents · 目錄</div><h2>目錄</h2><div class="rule"></div>
   <div class="toc">
-    <a class="toc-item" data-key="Chapter 一 · Course" href="#"><span class="toc-no"></span><span class="toc-t">一｜課程介紹</span><span class="toc-d">課程目標 → 兩天課程表 → 投影片地圖</span></a>
+    <a class="toc-item" data-key="Chapter 一 · Course" href="#"><span class="toc-no"></span><span class="toc-t">一｜課程介紹</span><span class="toc-d">課程目標 → 課程表（兩天 / Renewal）→ 投影片地圖</span></a>
     <a class="toc-item" data-key="Chapter 二 · 2025 Guidelines" href="#"><span class="toc-no"></span><span class="toc-t">二｜2025 指引更新</span><span class="toc-d">建議等級 → 生存之鏈 → 用詞 → 重點更新</span></a>
     <a class="toc-item" data-key="Chapter 三 · Universal Algorithm" href="#"><span class="toc-no"></span><span class="toc-t">三｜系統性評估</span><span class="toc-d">初步印象 → BLS → ABCDE → SAMPLE / 5H5T → 危急病人三步驟 → 何時終止</span></a>
     <a class="toc-item" data-key="Chapter 四 · Team" href="#"><span class="toc-no"></span><span class="toc-t">四｜高效能團隊</span><span class="toc-d">四大重點 → 減少中斷 → 角色與溝通</span></a>
@@ -75,7 +80,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 
 <section class="slide">
   <div class="kicker">課程介紹 · 目標</div>
-  <h2>課程目標：兩天之後，你能帶一場急救</h2><div class="rule" style="margin-bottom:22px"></div>
+  <h2>課程目標：課程結束時，你能帶一場急救</h2><div class="rule" style="margin-bottom:22px"></div>
   <div class="k4">
     <div class="k"><span>1</span><b>心臟停止</b><em>VF / pVT 電擊、PEA / Asystole 找可逆原因、高品質 CPR</em></div>
     <div class="k"><span>2</span><b>心律不整</b><em>動態心電圖判讀；有症狀的心搏過緩、心搏過速</em></div>
@@ -83,29 +88,48 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
     <div class="k"><span>4</span><b>團隊</b><em>高效能團隊、組長、迴路式溝通，通過 Megacode</em></div>
   </div>
   <div class="callout" style="margin-top:26px"><span class="h">課程的主軸</span>同一套<b>系統性評估</b>：先看病人、再看心律；先處理危及生命的問題，再找原因。</div>
-  <div class="notes">開場先講清楚兩天後要做到什麼：不是背流程圖，而是在 Megacode 當組長，帶團隊把一個病人從心臟停止救到 ROSC 後照護。</div>
+  <div class="notes">開場先講清楚課程結束時要做到什麼：不是背流程圖，而是在 Megacode 當組長，帶團隊把一個病人從心臟停止救到 ROSC 後照護。</div>
 </section>
 
 <section class="slide">
   <div class="kicker">課程介紹 · 課程表</div>
-  <h2>課程表：兩天、八個分站、一場 Megacode</h2><div class="rule" style="margin-bottom:20px"></div>
+  <h2>課程表：Provider 兩天課程</h2><div class="rule" style="margin-bottom:18px"></div>
   <div class="cols c2" style="gap:24px;align-items:start">
     <div class="day"><h3>第一天</h3><table class="tight">
-      <tr><td class="dose" style="width:34%">08:10–09:00</td><td><b>Course Introduction and Universal Algorithm</b></td></tr>
-      <tr><td class="dose">09:10–10:00</td><td><b>Interpretation of Dynamic EKG</b></td></tr>
-      <tr><td class="dose">10:10–11:50</td><td>分站教學</td></tr>
-      <tr><td class="dose">13:00–13:50</td><td><b>Acute Coronary Syndrome and Stroke</b></td></tr>
-      <tr><td class="dose">14:00–17:10</td><td>分站教學</td></tr>
+      <tr class="lec"><td class="dose" style="width:30%">08:10–09:00</td><td><b>Course Introduction and Universal Algorithm</b></td></tr>
+      <tr class="lec"><td class="dose" style="width:30%">09:10–10:00</td><td><b>Interpretation of Dynamic EKG</b></td></tr>
+      <tr><td class="dose" style="width:30%">10:10–11:50</td><td>分站 · 兩輪<div class="st"><span>BLS + AED</span><span>VF / pVT · Asystole / PEA</span></div></td></tr>
+      <tr class="lec"><td class="dose" style="width:30%">13:00–13:50</td><td><b>Acute Coronary Syndrome and Stroke</b></td></tr>
+      <tr><td class="dose" style="width:30%">14:00–17:10</td><td>分站 · 四輪<div class="st"><span>Tachycardia</span><span>Unstable Tachycardia &amp; Defibrillator</span><span>Bradycardia &amp; TCP</span><span>ACS &amp; Post-resuscitation Care</span></div></td></tr>
     </table></div>
     <div class="day"><h3>第二天</h3><table class="tight">
-      <tr><td class="dose" style="width:34%">08:00–08:50</td><td><b>Special Resuscitation</b></td></tr>
-      <tr><td class="dose">上午</td><td>分站教學（四站）</td></tr>
-      <tr><td class="dose">下午</td><td><b>Megacode Test</b></td></tr>
+      <tr class="lec"><td class="dose" style="width:30%">08:00–08:50</td><td><b>Special Resuscitation</b></td></tr>
+      <tr><td class="dose" style="width:30%">08:50–12:00</td><td>分站 · 四輪<div class="st"><span>Airway, Ventilation Control, ABG, ETCO₂</span><span>Megacode (1) Technical Skill</span><span>Megacode (2) Teamwork</span><span>Special Resuscitation</span></div></td></tr>
+      <tr class="exam"><td class="dose" style="width:30%">13:00–17:00</td><td><b>考試</b><div class="st"><span>Written Test</span><span>Airway and BLS</span><span>Megacode Test</span></div></td></tr>
     </table></div>
   </div>
-  <div class="callout" style="margin-top:22px"><span class="h">分站教學</span>第一天上午、下午共四站；第二天上午四站。學員分組輪站，第二天下午 Megacode Test。</div>
-  <div class="notes">課程表依 116 年度 ACLS 訓練課程的時段。分站的站名與輪站順序依當期課程安排說明。</div>
+  <div class="notes">Provider 兩天課程：講堂四堂（深色列），其餘分站教學，學員分四組輪站；第二天下午筆試、Airway / BLS 與 Megacode 測驗。站名依台大醫院 ACLS 訓練課程，實際輪站順序依當期分組。</div>
 </section>
+<section class="slide">
+  <div class="kicker">課程介紹 · 課程表</div>
+  <h2>課程表：Renewal 一天再認證課程</h2><div class="rule" style="margin-bottom:18px"></div>
+  <div class="cols c2" style="gap:24px;align-items:start">
+    <div class="day"><h3>上午</h3><table class="tight">
+      <tr class="lec"><td class="dose" style="width:30%">08:00–08:30</td><td><b>ACLS aims &amp; key principles, Universal Algorithm, Mega-VF, Equipment</b></td></tr>
+      <tr class="lec"><td class="dose" style="width:30%">08:30–09:00</td><td><b>Acute Coronary Syndrome</b></td></tr>
+      <tr class="lec"><td class="dose" style="width:30%">09:00–09:30</td><td><b>Acute Stroke</b></td></tr>
+      <tr><td class="dose" style="width:30%">09:30–12:10</td><td>分站 · 四輪<div class="st"><span>Airway management</span><span>BLS &amp; AED</span><span>VF &amp; pulseless VT</span><span>Asystole &amp; PEA</span></div></td></tr>
+    </table></div>
+    <div class="day"><h3>下午</h3><table class="tight">
+      <tr><td class="dose" style="width:30%">13:00–16:00</td><td>分站 · 四輪<div class="st"><span>Tachycardia</span><span>Bradycardia</span><span>Megacode: Technical Skill</span><span>Megacode: Teamwork</span></div></td></tr>
+      <tr class="exam"><td class="dose" style="width:30%">16:10</td><td><b>考試</b><div class="st"><span>Written Test</span><span>Megacode Test</span></div></td></tr>
+    </table></div>
+  </div>
+  <div class="callout" style="margin-top:20px"><span class="h">與兩天課程的差別</span>講堂縮短為三堂、沒有動態心電圖與特殊狀況專堂；分站八站集中在一天。BLS 與 Airway 在分站中每人實際操作並完成測驗。</div>
+  <div class="callout red" style="margin-top:14px"><span class="h">通過條件</span>全程參與，並通過 Written Test 與 Megacode Test。</div>
+  <div class="notes">Renewal 開場只有 30 分鐘，本份投影片建議只講：課程目標、課程表、系統性評估（圖 2-1、危急病人三步驟）、Megacode 兩原則八元素；2025 更新與團隊部分挑重點帶過。</div>
+</section>
+
 
 <section class="slide">
   <div class="kicker">課程介紹 · 投影片地圖</div>
@@ -169,7 +193,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
     <div class="card navy"><h3>Utstein 生存公式</h3><p style="font-size:24px;margin:6px 0">存活率 ＝ <b>醫學科學</b> × <b>教育效能</b> × <b>在地執行</b></p><ul class="dots sm"><li>指引品質、施救者的教育、在地運作的生存之鏈，三者相乘</li><li>2025 指引就是用這個架構組織</li></ul></div>
     <div class="card teal"><h3>一條鏈，四種情境通用</h3><ul class="dots sm"><li>成人、兒童、院內、院外原本四條鏈，2025 合成一條</li><li>「預防」尚未納入第七環</li><li>新生兒另有<b>新生兒照護之鏈</b></li></ul><p style="margin-top:8px;font-size:18px" class="muted">生存之鏈細節見第 3 章</p></div>
   </div>
-  <div class="notes">這一頁只帶架構：Utstein 生存公式說明為什麼我們要上課（教育效能），生存之鏈說明這兩天的課程在鏈上的哪幾環。第 3、4 環是這兩天的重點，第 5 環在第 8 章。</div>
+  <div class="notes">這一頁只帶架構：Utstein 生存公式說明為什麼我們要上課（教育效能），生存之鏈說明本課程的課程在鏈上的哪幾環。第 3、4 環是本課程的重點，第 5 環在第 8 章。</div>
 </section>
 
 <section class="slide">
@@ -187,7 +211,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 
 <section class="slide">
   <div class="kicker">2025 指引 · 成人 ALS</div>
-  <h2>成人高級救命術：這兩天會用到的更新</h2><div class="rule" style="margin-bottom:16px"></div>
+  <h2>成人高級救命術：本課程會用到的更新</h2><div class="rule" style="margin-bottom:16px"></div>
   <table class="tight">
     <tr><th style="width:24%">主題</th><th>2025 建議</th><th style="width:16%">詳見</th></tr>
     <tr><td><b>穩定度評估</b></td><td>快速評估臨床穩定度，更詳細描述器官灌流不良如何表現為不穩定</td><td>第 7 章</td></tr>
@@ -208,7 +232,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
     <div class="card teal"><h3>照護系統</h3><ul class="dots sm"><li>預防院內心臟停止：早期預警系統、快速反應團隊</li><li>復甦團隊至少一位受過 ACLS 訓練</li><li>院外：多數情況<b>現場持續復甦</b>，不急著送醫</li><li>醫療人員急救時可用<b>認知輔助工具</b></li></ul></div>
     <div class="card red"><h3>復甦後照護</h3><ul class="dots sm"><li>ROSC 後一律 <b>12 導程心電圖</b>；CT、心臟超音波可考慮</li><li>體溫控制 <b>32–37.5 °C</b>，無法聽從指令者至少 <b>36 小時</b></li><li>維持 <b>MAP ≥ 65 mmHg</b></li></ul></div>
   </div>
-  <div class="callout" style="margin-top:20px"><span class="h">訓練</span>CPR 訓練使用<b>回饋裝置</b>；腳本化事後檢討、快速循環刻意練習可以考慮 → 這兩天的分站就是這樣進行。</div>
+  <div class="callout" style="margin-top:20px"><span class="h">訓練</span>CPR 訓練使用<b>回饋裝置</b>；腳本化事後檢討、快速循環刻意練習可以考慮 → 本課程的分站就是這樣進行。</div>
   <div class="notes">BLS 的細節在第 3 章，復甦後照護在第 8 章（製作中）。體溫控制：2025 Part 11 建議 32–37.5 °C，對 ROSC 後無法聽從指令的成人，體溫控制至少 36 小時是合理的（2a）。</div>
 </section>
 
