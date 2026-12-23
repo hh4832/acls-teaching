@@ -65,7 +65,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <div class="toc">
     <a class="toc-item" data-key="Chapter 一 · Course" href="#"><span class="toc-no"></span><span class="toc-t">一｜課程介紹</span><span class="toc-d">課程目標 → 課程表（兩天 / Renewal）→ 投影片地圖</span></a>
     <a class="toc-item" data-key="Chapter 二 · 2025 Guidelines" href="#"><span class="toc-no"></span><span class="toc-t">二｜2025 指引更新</span><span class="toc-d">建議等級 → 生存之鏈 → 用詞 → 重點更新</span></a>
-    <a class="toc-item" data-key="Chapter 三 · Universal Algorithm" href="#"><span class="toc-no"></span><span class="toc-t">三｜系統性評估</span><span class="toc-d">初步印象 → BLS → ABCDE → SAMPLE / 5H5T → 危急病人三步驟 → 何時終止</span></a>
+    <a class="toc-item" data-key="Chapter 三 · Universal Algorithm" href="#"><span class="toc-no"></span><span class="toc-t">三｜系統性評估</span><span class="toc-d">叫叫 CAB → 活人：穩定 / 不穩定 → 死人：Secondary ABCD → 何時終止</span></a>
     <a class="toc-item" data-key="Chapter 四 · Team" href="#"><span class="toc-no"></span><span class="toc-t">四｜高效能團隊</span><span class="toc-d">四大重點 → 減少中斷 → 角色與溝通</span></a>
     <a class="toc-item" data-key="Chapter 五 · Megacode" href="#"><span class="toc-no"></span><span class="toc-t">五｜Megacode</span><span class="toc-d">組長的任務 → 通過的兩個原則 → 事前簡報與事後檢討</span></a>
   </div>
@@ -127,7 +127,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   </div>
   <div class="callout" style="margin-top:20px"><span class="h">與兩天課程的差別</span>講堂縮短為三堂、沒有動態心電圖與特殊狀況專堂；分站八站集中在一天。BLS 與 Airway 在分站中每人實際操作並完成測驗。</div>
   <div class="callout red" style="margin-top:14px"><span class="h">通過條件</span>全程參與，並通過 Written Test 與 Megacode Test。</div>
-  <div class="notes">Renewal 開場只有 30 分鐘，本份投影片建議只講：課程目標、課程表、系統性評估（圖 2-1、危急病人三步驟）、Megacode 兩原則八元素；2025 更新與團隊部分挑重點帶過。</div>
+  <div class="notes">Renewal 開場只有 30 分鐘，本份投影片建議只講：課程目標、課程表、系統性評估（叫叫 CAB、活人 / 死人兩條路）、Megacode 兩原則八元素；2025 更新與團隊部分挑重點帶過。</div>
 </section>
 
 
@@ -239,29 +239,36 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 <!-- ============ 03 UNIVERSAL ALGORITHM ============ -->
 <section class="slide divider">
   <div class="kicker" style="position:absolute;left:84px;top:64px">Chapter 三 · Universal Algorithm</div>
-  <div class="big"><div class="no">03</div><h2>系統性評估處置</h2><p>初步印象 · BLS 評估 · ACLS 初步與再次評估</p></div>
+  <div class="big"><div class="no">03</div><h2>系統性評估處置</h2><p>叫叫 CAB · 活人看穩定 · 死人做 Secondary ABCD</p></div>
 </section>
 
 <section class="slide">
-  <div class="kicker">系統性評估 · 圖 2-1</div>
-  <h2>系統性評估：先看意識，再決定從哪裡開始</h2><div class="rule" style="margin-bottom:10px"></div>
-  <svg class="flow" id="f21" viewBox="0 0 1440 620"></svg>
-  <div class="notes">依教材圖 2-1 重繪。走近病人先看外觀：意識不清 → 可能是心臟停止，先做 BLS 評估「叫叫 CABD」，完成後再進入 ACLS 評估；意識清醒 → 不需要 BLS 評估，直接進入 ACLS 初步評估 ABCDE，再做再次評估 SAMPLE 與 5H5T。</div>
+  <div class="kicker">系統性評估 · 流程</div>
+  <h2>系統性評估：叫叫 CAB，再分活人與死人</h2><div class="rule" style="margin-bottom:10px"></div>
+  <svg class="flow" id="f21" viewBox="0 0 1440 640"></svg>
+  <div class="notes">每個病人都從叫叫 CAB 開始：叫病人、叫人幫忙，同時看呼吸與摸脈搏。有脈搏是「活人」：ABCDE 評估加 O₂ · IV · Monitor · Vital signs，再判斷穩定或不穩定。沒有脈搏是「死人」：立即高品質 CPR 與電擊，接著做 Secondary ABCD。兩條路會互換：ROSC 就回到活人路線，失去脈搏就改走死人路線。教材圖 2-1 是以初步印象（意識清醒與否）分流到 BLS 評估或 ACLS 初步評估，這裡改用課堂上的「活人 / 死人」架構，內容相同。</div>
 </section>
 
 <section class="slide">
-  <div class="kicker">系統性評估 · ABCDE</div>
-  <h2>ACLS 初步評估：ABCDE</h2><div class="rule" style="margin-bottom:16px"></div>
-  <table>
-    <tr><th style="width:18%">項目</th><th style="width:36%">評估</th><th>處置</th></tr>
-    <tr><td><b>A 呼吸道</b></td><td>呼吸道通暢嗎？需要進階呼吸道嗎？</td><td>抽吸、口咽 / 鼻咽呼吸道、聲門上呼吸道，必要時氣管內管</td></tr>
-    <tr><td><b>B 呼吸</b></td><td>呼吸、氧合夠嗎？</td><td>給氧、甦醒球通氣，必要時呼吸器；維持 SpO₂ 約 90–98%</td></tr>
-    <tr><td><b>C 循環</b></td><td>血壓、心律、灌流</td><td>監視器、IV、輸液、升壓強心、抗心律不整藥物；收縮壓 &gt; 90、MAP ≥ 65</td></tr>
-    <tr><td><b>D 失能</b></td><td>神經功能：<b>AVPU</b>（清醒 / 對聲音 / 對痛 / 無反應）</td><td>想中風、腦損傷、低血糖</td></tr>
-    <tr><td><b>E 曝露</b></td><td>外觀：休克徵候、外傷、警示手環</td><td>依發現處理</td></tr>
-  </table>
-  <div class="callout" style="margin-top:18px"><span class="h">BLS 評估</span>意識不清先做 <b>叫叫 CABD</b>：叫病人、叫人幫忙，C 壓胸、A 呼吸道、B 呼吸、D 電擊（細節見第 3 章）。</div>
-  <div class="notes">ABCDE 的順序就是處理的優先順序：呼吸道沒有打開，後面都沒有意義。SpO₂ 與血壓目標依教材第 2 章；ROSC 後 MAP ≥ 65 mmHg 與 2025 Part 11 一致，各族群的 SpO₂ 目標見第 4 章。</div>
+  <div class="kicker">系統性評估 · ABCD</div>
+  <h2>活人做 ABCDE，死人做 Secondary ABCD</h2><div class="rule" style="margin-bottom:18px"></div>
+  <div class="cols c2" style="gap:24px;align-items:stretch">
+    <div class="card navy"><h3>活人：ABCDE 評估</h3><table class="tight">
+      <tr><td style="width:22%"><b>A 呼吸道</b></td><td>通暢嗎？抽吸、口咽 / 鼻咽呼吸道，必要時插管</td></tr>
+      <tr><td><b>B 呼吸</b></td><td>給氧、必要時甦醒球通氣；SpO₂ 約 90–98%</td></tr>
+      <tr><td><b>C 循環</b></td><td>監視器、IV、血壓、心律、灌流</td></tr>
+      <tr><td><b>D 失能</b></td><td>AVPU；想中風、腦損傷、低血糖</td></tr>
+      <tr><td><b>E 曝露</b></td><td>休克徵候、外傷、警示手環</td></tr>
+    </table></div>
+    <div class="card red"><h3>死人：Secondary ABCD</h3><table class="tight">
+      <tr><td style="width:22%"><b>A 呼吸道</b></td><td>考慮進階呼吸道（聲門上或氣管內管），不中斷壓胸</td></tr>
+      <tr><td><b>B 呼吸</b></td><td>波形 ETCO₂ 確認管位並固定；每 6 秒 1 次，避免過度通氣</td></tr>
+      <tr><td><b>C 循環</b></td><td>IV / IO、腎上腺素與抗心律不整藥物；每 2 分鐘看心律</td></tr>
+      <tr><td><b>D 鑑別診斷</b></td><td>5H5T 找可逆原因</td></tr>
+    </table></div>
+  </div>
+  <div class="callout" style="margin-top:20px"><span class="h">共同點</span>A → B → C 的順序就是處理的優先順序；差別在死人<b>壓胸與電擊優先</b>，其餘在不中斷 CPR 的前提下進行（細節見第 4、6 章）。</div>
+  <div class="notes">活人的 ABCDE 依教材第 2 章 ACLS 初步評估；SpO₂ 目標依教材，各族群細節見第 4 章。死人的 Secondary ABCD 是課堂架構，對應第 6 章心臟停止流程：進階呼吸道、波形 ETCO₂ 確認管位、建立進階呼吸道後每 6 秒 1 次通氣、IV 優先於 IO、每 2 分鐘檢查心律，並找 5H5T。</div>
 </section>
 
 <section class="slide">
@@ -291,13 +298,13 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 
 <section class="slide">
   <div class="kicker">系統性評估 · 危急病人</div>
-  <h2>危急但心臟未停止：三步驟</h2><div class="rule" style="margin-bottom:22px"></div>
+  <h2>活人：危急但心臟未停止的三步驟</h2><div class="rule" style="margin-bottom:22px"></div>
   <div class="cols c3" style="gap:22px">
     <div class="card navy"><div class="stat" style="font-size:52px">①</div><h3 style="margin-top:8px">O₂ · IV · Monitor</h3><ul class="dots sm"><li>給氧（低血氧時）</li><li>建立 IV，必要時輸液</li><li>接上心電圖監視器</li></ul></div>
     <div class="card teal"><div class="stat" style="font-size:52px">②</div><h3 style="margin-top:8px">Vital signs</h3><ul class="dots sm"><li>血壓、呼吸速率、脈搏</li><li>體溫、SpO₂</li><li>需要時 12 導程 EKG</li></ul></div>
     <div class="card red"><div class="stat" style="font-size:52px">③</div><h3 style="margin-top:8px">低血壓：依序想</h3><ul class="dots sm"><li><b>Rate</b>：太快或太慢 → 心搏過速 / 過緩流程</li><li><b>Volume</b>：生理食鹽水 250–500 mL</li><li><b>Pump / Resistance</b>：仍低血壓 → 升壓劑</li></ul></div>
   </div>
-  <div class="callout" style="margin-top:22px"><span class="h">急救五要素</span>BLS 評估、ACLS 初步評估、ACLS 再次評估，加上危急病人的這三步驟，教材統稱為「急救五要素」。</div>
+  <div class="callout red" style="margin-top:22px"><span class="h">穩定嗎？</span>心律不整造成<b>昏、痛、喘、休克、低血壓</b> → 不穩定，立即電擊或節律器；穩定 → 12 導程、找原因、會診（詳見第 7 章）。</div>
   <div class="notes">這三步驟就是心搏過緩、心搏過速流程圖第 ② 格的口訣「O₂、IV、Monitor、Vital signs、EKG」。低血壓的 Rate → Volume → Pump → Resistance 是第 10 章（急性肺水腫、低血壓、休克）的主軸。</div>
 </section>
 
@@ -409,7 +416,7 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <h2>重點回顧</h2><div class="rule" style="margin-bottom:18px"></div>
   <div class="cols c2" style="gap:22px">
     <div class="card navy"><h3>2025 指引</h3><ul class="dots sm"><li>看懂 <span class="cor c1">1</span> <span class="cor c2a">2a</span> <span class="cor c2b">2b</span> <span class="cor c3">3</span>：強度與證據是兩件事</li><li>生存之鏈整合成一條六環</li><li>IV 優先、多型 VT 立即去顫、AF / AFL ≥ 200 J</li></ul></div>
-    <div class="card teal"><h3>系統性評估</h3><ul class="dots sm"><li>初步印象 → BLS（叫叫 CABD）→ ABCDE → SAMPLE / 5H5T</li><li>危急病人：O₂ · IV · Monitor → Vital signs → Rate / Volume / Pump</li></ul></div>
+    <div class="card teal"><h3>系統性評估</h3><ul class="dots sm"><li>叫叫 CAB → 活人：ABCDE、穩定 / 不穩定</li><li>死人：CPR、電擊 → Secondary ABCD、5H5T</li><li>危急病人：O₂ · IV · Monitor → Vital signs → Rate / Volume / Pump</li></ul></div>
     <div class="card red"><h3>高效能團隊</h3><ul class="dots sm"><li>時間、品質、協調、執行</li><li>CCF ≥ 60%，最好 ≥ 80%</li><li>迴路式溝通、CPR 教練</li></ul></div>
     <div class="card amber"><h3>Megacode</h3><ul class="dots sm"><li>看監視器：心律改變先摸脈搏</li><li>看組員：督導每個角色</li><li>結束後用 GAS 檢討</li></ul></div>
   </div>
@@ -440,15 +447,23 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 <script>
 /* 圖 2-1 系統性評估處置 */
 flow("f21",[
- {x:520,y:10,w:400,h:110,t:"初步印象\n走近病人：意識清醒嗎？",k:"dec",fs:22},
- {x:40,y:200,w:440,h:230,t:"BLS 評估：叫叫 CABD\n叫：拍肩呼叫，檢查反應\n叫：求救、拿電擊器\n同時看呼吸與脈搏\nC 壓胸 · A 呼吸道 · B 呼吸 · D 電擊",k:"navy",fs:20},
- {x:540,y:400,w:380,h:200,t:"ACLS 初步評估\nA 呼吸道 · B 呼吸\nC 循環 · D 失能\nE 曝露",k:"key",fs:22},
- {x:990,y:400,w:410,h:200,t:"ACLS 再次評估\nSAMPLE 重點病史\n5H5T 可逆原因",fs:22}
+ {x:470,y:10,w:500,h:120,t:"叫叫 CAB\n叫：拍肩呼叫｜叫：求救、拿 AED\n同時看呼吸、摸脈搏（≤ 10 秒）",k:"navy",fs:21},
+ {x:570,y:170,w:300,h:80,t:"有脈搏嗎？",k:"dec",fs:24},
+ {x:40,y:290,w:400,h:110,t:"活人：ABCDE 評估\nO₂ · IV · Monitor · Vital signs",k:"main",fs:21},
+ {x:40,y:435,w:400,h:85,t:"穩定嗎？\n昏 · 痛 · 喘 · 休克 · 低血壓",k:"dec",fs:20},
+ {x:40,y:555,w:190,h:80,t:"不穩定\n立即電擊 / 節律器",k:"end",fs:18},
+ {x:250,y:555,w:190,h:80,t:"穩定\n12 導程、找原因",k:"main",fs:18},
+ {x:1000,y:290,w:400,h:110,t:"死人：高品質 CPR\n電擊（AED / 去顫器）",k:"end",fs:21},
+ {x:1000,y:435,w:400,h:200,t:"Secondary ABCD\nA 進階呼吸道\nB 確認管位、波形 ETCO₂\nC IV / IO、藥物、看心律\nD 鑑別診斷 5H5T",k:"key",fs:20},
+ {x:500,y:330,w:440,h:110,t:"ROSC → 回到活人路線\n失去脈搏 → 改走死人路線",k:"note",fs:20}
 ],[
- {p:[[520,65],[260,65],[260,200]],l:"意識不清",lx:390,ly:52},
- {p:[[720,120],[720,400]],l:"意識清醒",lx:735,ly:270,a:"start"},
- {p:[[260,430],[260,500],[540,500]],l:"完成 BLS 後",lx:280,ly:470,a:"start"},
- {p:[[920,500],[990,500]]}
+ {p:[[720,130],[720,170]]},
+ {p:[[570,210],[240,210],[240,290]],l:"有：活人",lx:400,ly:196},
+ {p:[[870,210],[1200,210],[1200,290]],l:"沒有：死人",lx:1035,ly:196},
+ {p:[[240,400],[240,435]]},
+ {p:[[135,520],[135,555]]},
+ {p:[[345,520],[345,555]]},
+ {p:[[1200,400],[1200,435]]}
 ]);
 </script>
 <script src="../shared/deck.js"></script>
