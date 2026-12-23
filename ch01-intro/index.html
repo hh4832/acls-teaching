@@ -37,8 +37,8 @@
 .map a.todo{border-left-color:var(--line);opacity:.7}
 .day tr.lec td{background:#eef2f9}
 .day tr.exam td{background:#fbecec}
-.st{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.st span{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px;padding:3px 10px;font-size:17px;line-height:1.35}
+.st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.st span{display:flex;align-items:center;justify-content:center;text-align:center;height:58px;box-sizing:border-box;background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px;padding:3px 10px;font-size:17px;line-height:1.3}
 .exam .st span{border-left-color:var(--red)}
 body.m .toc,body.m .k4,body.m .chain,body.m .map{grid-template-columns:1fr}
 body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
@@ -96,16 +96,16 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <h2>課程表：Provider 兩天課程</h2><div class="rule" style="margin-bottom:18px"></div>
   <div class="cols c2" style="gap:24px;align-items:start">
     <div class="day"><h3>第一天</h3><table class="tight">
-      <tr class="lec"><td class="dose" style="width:30%">08:10–09:00</td><td><b>Course Introduction and Universal Algorithm</b></td></tr>
-      <tr class="lec"><td class="dose" style="width:30%">09:10–10:00</td><td><b>Interpretation of Dynamic EKG</b></td></tr>
-      <tr><td class="dose" style="width:30%">10:10–11:50</td><td>分站 · 兩輪<div class="st"><span>BLS + AED</span><span>VF / pVT · Asystole / PEA</span></div></td></tr>
-      <tr class="lec"><td class="dose" style="width:30%">13:00–13:50</td><td><b>Acute Coronary Syndrome and Stroke</b></td></tr>
-      <tr><td class="dose" style="width:30%">14:00–17:10</td><td>分站 · 四輪<div class="st"><span>Tachycardia</span><span>Unstable Tachycardia &amp; Defibrillator</span><span>Bradycardia &amp; TCP</span><span>ACS &amp; Post-resuscitation Care</span></div></td></tr>
+      <tr class="lec"><td class="dose" style="width:26%">08:10–09:00</td><td><b>Course Introduction and Universal Algorithm</b></td></tr>
+      <tr class="lec"><td class="dose" style="width:26%">09:10–10:00</td><td><b>Interpretation of Dynamic EKG</b></td></tr>
+      <tr><td class="dose" style="width:26%">10:10–11:50</td><td>分站 · 兩輪<div class="st"><span>BLS + AED</span><span>VF / pVT · Asystole / PEA</span></div></td></tr>
+      <tr class="lec"><td class="dose" style="width:26%">13:00–13:50</td><td><b>Acute Coronary Syndrome and Stroke</b></td></tr>
+      <tr><td class="dose" style="width:26%">14:00–17:10</td><td>分站 · 四輪<div class="st"><span>Tachycardia</span><span>Unstable Tachycardia &amp; Defibrillator</span><span>Bradycardia &amp; TCP</span><span>ACS &amp; Post-resuscitation Care</span></div></td></tr>
     </table></div>
     <div class="day"><h3>第二天</h3><table class="tight">
-      <tr class="lec"><td class="dose" style="width:30%">08:00–08:50</td><td><b>Special Resuscitation</b></td></tr>
-      <tr><td class="dose" style="width:30%">08:50–12:00</td><td>分站 · 四輪<div class="st"><span>Airway, Ventilation Control, ABG, ETCO₂</span><span>Megacode (1) Technical Skill</span><span>Megacode (2) Teamwork</span><span>Special Resuscitation</span></div></td></tr>
-      <tr class="exam"><td class="dose" style="width:30%">13:00–17:00</td><td><b>考試</b><div class="st"><span>Written Test</span><span>Airway and BLS</span><span>Megacode Test</span></div></td></tr>
+      <tr class="lec"><td class="dose" style="width:26%">08:00–08:50</td><td><b>Special Resuscitation</b></td></tr>
+      <tr><td class="dose" style="width:26%">08:50–12:00</td><td>分站 · 四輪<div class="st"><span>Airway, Ventilation Control, ABG, ETCO₂</span><span>Megacode (1) Technical Skill</span><span>Megacode (2) Teamwork</span><span>Special Resuscitation</span></div></td></tr>
+      <tr class="exam"><td class="dose" style="width:26%">13:00–17:00</td><td><b>考試</b><div class="st"><span>Written Test</span><span>Airway and BLS</span><span>Megacode Test</span></div></td></tr>
     </table></div>
   </div>
   <div class="notes">Provider 兩天課程：講堂四堂（深色列），其餘分站教學，學員分四組輪站；第二天下午筆試、Airway / BLS 與 Megacode 測驗。站名依台大醫院 ACLS 訓練課程，實際輪站順序依當期分組。</div>
@@ -115,14 +115,14 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <h2>課程表：Renewal 一天再認證課程</h2><div class="rule" style="margin-bottom:18px"></div>
   <div class="cols c2" style="gap:24px;align-items:start">
     <div class="day"><h3>上午</h3><table class="tight">
-      <tr class="lec"><td class="dose" style="width:30%">08:00–08:30</td><td><b>ACLS aims &amp; key principles, Universal Algorithm, Mega-VF, Equipment</b></td></tr>
-      <tr class="lec"><td class="dose" style="width:30%">08:30–09:00</td><td><b>Acute Coronary Syndrome</b></td></tr>
-      <tr class="lec"><td class="dose" style="width:30%">09:00–09:30</td><td><b>Acute Stroke</b></td></tr>
-      <tr><td class="dose" style="width:30%">09:30–12:10</td><td>分站 · 四輪<div class="st"><span>Airway management</span><span>BLS &amp; AED</span><span>VF &amp; pulseless VT</span><span>Asystole &amp; PEA</span></div></td></tr>
+      <tr class="lec"><td class="dose" style="width:26%">08:00–08:30</td><td><b>ACLS aims &amp; key principles, Universal Algorithm, Mega-VF, Equipment</b></td></tr>
+      <tr class="lec"><td class="dose" style="width:26%">08:30–09:00</td><td><b>Acute Coronary Syndrome</b></td></tr>
+      <tr class="lec"><td class="dose" style="width:26%">09:00–09:30</td><td><b>Acute Stroke</b></td></tr>
+      <tr><td class="dose" style="width:26%">09:30–12:10</td><td>分站 · 四輪<div class="st"><span>Airway management</span><span>BLS &amp; AED</span><span>VF &amp; pulseless VT</span><span>Asystole &amp; PEA</span></div></td></tr>
     </table></div>
     <div class="day"><h3>下午</h3><table class="tight">
-      <tr><td class="dose" style="width:30%">13:00–16:00</td><td>分站 · 四輪<div class="st"><span>Tachycardia</span><span>Bradycardia</span><span>Megacode: Technical Skill</span><span>Megacode: Teamwork</span></div></td></tr>
-      <tr class="exam"><td class="dose" style="width:30%">16:10</td><td><b>考試</b><div class="st"><span>Written Test</span><span>Megacode Test</span></div></td></tr>
+      <tr><td class="dose" style="width:26%">13:00–16:00</td><td>分站 · 四輪<div class="st"><span>Tachycardia</span><span>Bradycardia</span><span>Megacode: Technical Skill</span><span>Megacode: Teamwork</span></div></td></tr>
+      <tr class="exam"><td class="dose" style="width:26%">16:10</td><td><b>考試</b><div class="st"><span>Written Test</span><span>Megacode Test</span></div></td></tr>
     </table></div>
   </div>
   <div class="callout" style="margin-top:20px"><span class="h">與兩天課程的差別</span>講堂縮短為三堂、沒有動態心電圖與特殊狀況專堂；分站八站集中在一天。BLS 與 Airway 在分站中每人實際操作並完成測驗。</div>
