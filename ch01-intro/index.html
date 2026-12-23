@@ -40,6 +40,20 @@
 .st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
 .st span{display:flex;align-items:center;justify-content:center;text-align:center;height:58px;box-sizing:border-box;background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px;padding:3px 10px;font-size:17px;line-height:1.3}
 .exam .st span{border-left-color:var(--red)}
+.why{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:18px}
+.why .w{background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--navy);border-radius:14px;padding:16px 20px;min-height:150px}
+.why .w.main{border-top-color:var(--red)}
+.why .q{font-weight:900;font-size:30px;color:var(--navy)}
+.why .hint{float:right}
+.why .ans{font-size:24px;margin-top:12px;line-height:1.45}
+.why .ans.no{color:var(--muted);text-decoration:line-through}
+.why .ans.meh{color:var(--muted)}
+.why .ans.yes{color:var(--red)}
+.ev{margin-top:20px;min-height:220px}
+.ev .hint{display:block;margin-bottom:6px}
+.ev .card p{font-size:19px;line-height:1.5;margin:10px 0 0}
+.ev .stat{font-size:60px}
+body.m .why{grid-template-columns:1fr}
 body.m .toc,body.m .k4,body.m .chain,body.m .map{grid-template-columns:1fr}
 body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 </style>
@@ -60,6 +74,21 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
 </section>
 
 <!-- ============ TOC ============ -->
+<section class="slide">
+  <div class="kicker">開場 · 為什麼</div>
+  <h2>為什麼要上 ACLS？</h2><div class="rule" style="margin-bottom:20px"></div>
+  <div class="why">
+    <div class="reveal w"><span class="hint">▶ 點擊</span><div class="q">急診斂財？</div><div class="ans no">✗ 不是</div></div>
+    <div class="reveal w"><span class="hint">▶ 點擊</span><div class="q">評鑑需要？</div><div class="ans meh">要，但不是理由</div></div>
+    <div class="reveal w main"><span class="hint">▶ 點擊</span><div class="q">最主要的原因？</div><div class="ans yes">受過訓練的人在場，<b>病人活下來的機會不一樣</b></div></div>
+  </div>
+  <div class="reveal ev"><span class="hint">▶ 點擊看證據</span><div class="ans"><div class="cols c3" style="gap:20px">
+    <div class="card red"><div class="stat">38% <small>vs 10%</small></div><p>院內心臟停止由<b>受過 ACLS 訓練的護理師</b>發現，存活出院率（Dane 2000）</p></div>
+    <div class="card navy"><div class="stat">22% <small>vs 0%</small></div><p>急救團隊<b>至少一人受過 ACLS 訓練</b>，1 年存活率；ROSC 也較高（43% vs 27%）（Moretti 2007）</p></div>
+    <div class="card amber"><div class="stat">0 <small>/ 45</small></div><p>沒有受過正式訓練的住院醫師做模擬急救，<b>沒有人通過 BLS</b>，只有約三成會處理 VF（Lowenstein 1981）</p></div>
+  </div></div></div>
+  <div class="notes">開場先問學員：為什麼來上課？讓大家講，再一格一格點開。評鑑與證照要求是事實，但真正的理由是病人預後。三篇都是觀察性研究或模擬測試，只能說「相關」，不是隨機試驗；但方向一致：會不會 ACLS，結果不一樣。Dane 2000：550 床醫學中心，由 ACLS 受訓護理師發現的病人 88 人中 33 人存活出院（38%），未受訓護理師發現的 29 人中 3 人（10%）。Moretti 2007：巴西多中心前瞻性世代研究，團隊至少一位 ACLS 受訓者時 ROSC 43.4% vs 27.1%、30 天存活 26.8% vs 5.9%、1 年存活 21.9% vs 0%；存活出院 31.7% vs 20.6% 未達統計顯著。Lowenstein 1981：45 位內外科住院醫師模擬急救，沒有人通過 BLS，VF、asystole、完全房室阻斷分別只有 31%、40%、33% 處理正確。2025 指引生存之鏈與 Utstein 公式（下一節）也把「教育效能」列為影響存活的三個因素之一。</div>
+</section>
 <section class="slide">
   <div class="kicker">Contents · 目錄</div><h2>目錄</h2><div class="rule"></div>
   <div class="toc">
@@ -427,12 +456,15 @@ body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
   <div class="kicker">參考資料</div>
   <h2>參考資料 <small>點擊「連結 ↗」開啟原文</small></h2><div class="rule" style="margin-bottom:18px"></div>
   <ul class="refs">
-    <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">教材</span>胡勝川、楊久滕。〈第 1 章 2025 年 CPR 和 ECC 指導原則更新之處〉〈第 2 章 急救概論（系統性評估處置及高效能團隊）〉。ACLS 精華 第七版。圖 2-1 依原圖內容重繪。</li>
+    <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">教材</span>胡勝川、楊久滕。〈第 1 章 2025 年 CPR 和 ECC 指導原則更新之處〉〈第 2 章 急救概論（系統性評估處置及高效能團隊）〉。ACLS 精華 第七版。系統性評估流程依課堂「活人 / 死人」架構改繪（對應教材圖 2-1）。</li>
     <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">指引</span>2025 AHA Guidelines for CPR and ECC（各 Part 全文）。<a href="https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines" target="_blank" rel="noopener">連結 ↗</a></li>
     <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">指引</span>Part 4: Systems of Care. <i>Circulation</i> 2025;152(suppl 2):S353–S384. <a href="https://doi.org/10.1161/CIR.0000000000001378" target="_blank" rel="noopener">連結 ↗</a></li>
     <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">指引</span>Part 9: Adult Advanced Life Support. <i>Circulation</i> 2025;152(16 suppl 2):S538–S577. <a href="https://doi.org/10.1161/CIR.0000000000001376" target="_blank" rel="noopener">連結 ↗</a></li>
     <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">指引</span>Part 11: Post–Cardiac Arrest Care. 2025 AHA Guidelines for CPR and ECC. <a href="https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care" target="_blank" rel="noopener">連結 ↗</a></li>
-  </ul>
+    <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">研究</span>Dane FC, Russell-Lindgren KS, Parish DC, et al. In-hospital resuscitation: association between ACLS training and survival to discharge. <i>Resuscitation</i> 2000;47(1):83–87. <a href="https://doi.org/10.1016/s0300-9572(00)00210-0" target="_blank" rel="noopener">連結 ↗</a></li>
+    <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">研究</span>Moretti MA, Cesar LAM, Nusbacher A, et al. Advanced cardiac life support training improves long-term survival from in-hospital cardiac arrest. <i>Resuscitation</i> 2007;72(3):458–465. <a href="https://doi.org/10.1016/j.resuscitation.2006.06.039" target="_blank" rel="noopener">連結 ↗</a></li>
+    <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">研究</span>Lowenstein SR, Hansbrough JF, Libby LS, et al. Cardiopulmonary resuscitation by medical and surgical house-officers. <i>Lancet</i> 1981;2(8248):679–681. <a href="https://doi.org/10.1016/s0140-6736(81)91008-4" target="_blank" rel="noopener">連結 ↗</a></li>
+</ul>
   <div class="callout" style="margin-top:20px;font-size:18px;padding:10px 18px"><span class="h">使用聲明</span>本投影片供 ACLS 教學使用，課程時段依當期課程表為準。</div>
 </section>
 
