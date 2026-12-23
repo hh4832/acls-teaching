@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACLS 課程開場｜2025 指引更新、系統性評估、高效能團隊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/deck.css">
+<style>
+/* ---------- chapter 1–2 components ---------- */
+.ecgbox{border-radius:12px;overflow:hidden;border:1px solid #1e2a40}
+.ecgbox canvas{display:block}
+.title .ekg-live{position:absolute;left:0;right:0;top:600px;opacity:.95}
+.title .ekg-live .ecgbox{border:0;border-radius:0}
+.toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.toc-item{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:16px;align-items:baseline;background:var(--paper);border:1px solid var(--line);border-top:6px solid var(--navy);border-radius:14px;padding:16px 22px;color:var(--ink);text-decoration:none;transition:border-color .15s}
+.toc-item:hover{border-color:var(--red)}
+.toc-no{grid-row:1/3;font:700 38px var(--mono);color:var(--red);min-width:2.2ch}
+.toc-t{font-weight:900;font-size:25px;color:var(--navy)}
+.toc-d{color:var(--muted);font-size:18px;line-height:1.45;margin-top:4px}
+.k4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.k4 .k{background:var(--paper);border:1px solid var(--line);border-top:8px solid var(--red);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.k4 .k span{font:900 40px var(--font);color:var(--red);line-height:1}.k4 .k b{font-size:25px;color:var(--navy)}.k4 .k em{font-style:normal;font-size:18px;color:var(--muted);line-height:1.5}
+.chain{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.chain .lk{background:var(--paper);border:2px solid var(--navy);border-radius:999px;padding:14px 8px;text-align:center;font-size:19px;line-height:1.35;color:var(--navy);font-weight:700}
+.chain .lk span{display:block;font:700 26px var(--mono);color:var(--red)}
+.day{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.day h3{background:var(--navy);color:#fff;margin:0;padding:12px 18px;font-size:24px}
+.day table{margin:0}
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.map a{display:block;background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:12px;padding:12px 16px;color:var(--ink);text-decoration:none}
+.map a:hover{border-left-color:var(--red)}
+.map a b{display:block;font-size:21px;color:var(--navy)}
+.map a em{font-style:normal;font-size:17px;color:var(--muted)}
+.map a.todo{border-left-color:var(--line);opacity:.7}
+body.m .toc,body.m .k4,body.m .chain,body.m .map{grid-template-columns:1fr}
+body.m .title .ekg-live{position:relative;top:auto;margin-top:30px}
+</style>
+</head>
+<body>
+<div id="stage"><div id="deck">
+
+<!-- ============ TITLE ============ -->
+<section class="slide title">
+  <div class="ekg-live"><div class="ecgbox"><canvas class="ecg" data-r="nsr" data-h="150" data-sec="6" data-hr="75" data-lead=" " data-autoplay></canvas></div></div>
+  <div class="inner">
+    <div class="kicker">ACLS Instructor · Chapter 1–2</div>
+    <h1>ACLS 課程開場<br><span style="font-size:58px;font-weight:500;color:#c8d3ea">Course Introduction &amp; Universal Algorithm</span></h1>
+    <p class="sub" style="margin-top:28px;font-size:30px;color:#fff;font-weight:700">講師：台北市立聯合醫院陽明院區　急診主治醫師 懷顥</p>
+  </div>
+  <div class="meta">原著章節：胡勝川、楊久滕〈第 1 章 2025 年 CPR 和 ECC 指導原則更新之處〉〈第 2 章 急救概論（系統性評估處置及高效能團隊）〉｜依 2025 AHA CPR &amp; ECC 指引逐項核對</div>
+  <div class="notes">這份是兩天課程第一堂「Course Introduction and Universal Algorithm」用的投影片，整合教材第 1 章（2025 指引更新）與第 2 章（系統性評估與高效能團隊）。各主題的細節在各章投影片，這裡只講整體架構，並告訴學員之後在哪一堂、哪一站會再深入。</div>
+</section>
+
+<!-- ============ TOC ============ -->
+<section class="slide">
+  <div class="kicker">Contents · 目錄</div><h2>目錄</h2><div class="rule"></div>
+  <div class="toc">
+    <a class="toc-item" data-key="Chapter 一 · Course" href="#"><span class="toc-no"></span><span class="toc-t">一｜課程介紹</span><span class="toc-d">課程目標 → 兩天課程表 → 投影片地圖</span></a>
+    <a class="toc-item" data-key="Chapter 二 · 2025 Guidelines" href="#"><span class="toc-no"></span><span class="toc-t">二｜2025 指引更新</span><span class="toc-d">建議等級 → 生存之鏈 → 用詞 → 重點更新</span></a>
+    <a class="toc-item" data-key="Chapter 三 · Universal Algorithm" href="#"><span class="toc-no"></span><span class="toc-t">三｜系統性評估</span><span class="toc-d">初步印象 → BLS → ABCDE → SAMPLE / 5H5T → 危急病人三步驟 → 何時終止</span></a>
+    <a class="toc-item" data-key="Chapter 四 · Team" href="#"><span class="toc-no"></span><span class="toc-t">四｜高效能團隊</span><span class="toc-d">四大重點 → 減少中斷 → 角色與溝通</span></a>
+    <a class="toc-item" data-key="Chapter 五 · Megacode" href="#"><span class="toc-no"></span><span class="toc-t">五｜Megacode</span><span class="toc-d">組長的任務 → 通過的兩個原則 → 事前簡報與事後檢討</span></a>
+  </div>
+  <p style="margin-top:26px;font-size:22px" class="muted">圖例：<span class="cor c1">Class 1</span> 建議 <span class="cor c2a">2a</span> 合理 <span class="cor c2b">2b</span> 可考慮 <span class="cor c3">3</span> 無益 / 有害　<span class="tag new">NEW 2025</span>　點選章節可直接跳頁</p>
+</section>
+
+<!-- ============ 01 COURSE ============ -->
+<section class="slide divider">
+  <div class="kicker" style="position:absolute;left:84px;top:64px">Chapter 一 · Course</div>
+  <div class="big"><div class="no">01</div><h2>課程介紹</h2><p>課程目標 · 課程表 · 投影片地圖</p></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">課程介紹 · 目標</div>
+  <h2>課程目標：兩天之後，你能帶一場急救</h2><div class="rule" style="margin-bottom:22px"></div>
+  <div class="k4">
+    <div class="k"><span>1</span><b>心臟停止</b><em>VF / pVT 電擊、PEA / Asystole 找可逆原因、高品質 CPR</em></div>
+    <div class="k"><span>2</span><b>心律不整</b><em>動態心電圖判讀；有症狀的心搏過緩、心搏過速</em></div>
+    <div class="k"><span>3</span><b>停止前後</b><em>急性冠心症、急性腦中風、ROSC 後照護、特殊狀況</em></div>
+    <div class="k"><span>4</span><b>團隊</b><em>高效能團隊、組長、迴路式溝通，通過 Megacode</em></div>
+  </div>
+  <div class="callout" style="margin-top:26px"><span class="h">課程的主軸</span>同一套<b>系統性評估</b>：先看病人、再看心律；先處理危及生命的問題，再找原因。</div>
+  <div class="notes">開場先講清楚兩天後要做到什麼：不是背流程圖，而是在 Megacode 當組長，帶團隊把一個病人從心臟停止救到 ROSC 後照護。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">課程介紹 · 課程表</div>
+  <h2>課程表：兩天、八個分站、一場 Megacode</h2><div class="rule" style="margin-bottom:20px"></div>
+  <div class="cols c2" style="gap:24px;align-items:start">
+    <div class="day"><h3>第一天</h3><table class="tight">
+      <tr><td class="dose" style="width:34%">08:10–09:00</td><td><b>Course Introduction and Universal Algorithm</b></td></tr>
+      <tr><td class="dose">09:10–10:00</td><td><b>Interpretation of Dynamic EKG</b></td></tr>
+      <tr><td class="dose">10:10–11:50</td><td>分站教學</td></tr>
+      <tr><td class="dose">13:00–13:50</td><td><b>Acute Coronary Syndrome and Stroke</b></td></tr>
+      <tr><td class="dose">14:00–17:10</td><td>分站教學</td></tr>
+    </table></div>
+    <div class="day"><h3>第二天</h3><table class="tight">
+      <tr><td class="dose" style="width:34%">08:00–08:50</td><td><b>Special Resuscitation</b></td></tr>
+      <tr><td class="dose">上午</td><td>分站教學（四站）</td></tr>
+      <tr><td class="dose">下午</td><td><b>Megacode Test</b></td></tr>
+    </table></div>
+  </div>
+  <div class="callout" style="margin-top:22px"><span class="h">分站教學</span>第一天上午、下午共四站；第二天上午四站。學員分組輪站，第二天下午 Megacode Test。</div>
+  <div class="notes">課程表依 116 年度 ACLS 訓練課程的時段。分站的站名與輪站順序依當期課程安排說明。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">課程介紹 · 投影片地圖</div>
+  <h2>投影片地圖：每一堂課對應哪一章</h2><div class="rule" style="margin-bottom:20px"></div>
+  <div class="map">
+    <a href="./"><b>課程開場（本份）</b><em>第 1–2 章 · Course Introduction and Universal Algorithm</em></a>
+    <a href="../ch05-ecg/"><b>動態心電圖判讀</b><em>第 5 章 · Interpretation of Dynamic EKG</em></a>
+    <a href="../ch09-acs/"><b>急性冠狀動脈症候群</b><em>第 9 章 · ACS and Stroke</em></a>
+    <a href="../ch11-stroke/"><b>急性腦中風</b><em>第 11 章 · ACS and Stroke</em></a>
+    <a class="todo" href="#"><b>特殊狀況下的復甦術</b><em>第 12 章 · Special Resuscitation（製作中）</em></a>
+    <a href="../ch03-bls/"><b>成人基本救命術</b><em>第 3 章 · 分站參考</em></a>
+    <a href="../ch04-airway/"><b>呼吸道與氧氣治療</b><em>第 4 章 · 分站參考</em></a>
+    <a href="../ch06-cardiac-arrest/"><b>心臟停止之治療</b><em>第 6 章 · 分站參考、Megacode</em></a>
+    <a href="../ch07-bradycardia/"><b>有症狀的心搏過緩</b><em>第 7 章 · 分站參考</em></a>
+    <a href="../ch07-tachycardia/"><b>有症狀的心搏過速</b><em>第 7 章 · 分站參考</em></a>
+  </div>
+  <div class="notes">點卡片可以直接開啟該章投影片。第 8 章（復甦後照護）、第 10 章（急性肺水腫、低血壓、休克）、第 12 章（特殊狀況下的復甦術）尚在製作。</div>
+</section>
+
+<!-- ============ 02 GUIDELINES ============ -->
+<section class="slide divider">
+  <div class="kicker" style="position:absolute;left:84px;top:64px">Chapter 二 · 2025 Guidelines</div>
+  <div class="big"><div class="no">02</div><h2>2025 年 CPR 和 ECC 指導原則更新</h2><p>建議等級 · 生存之鏈 · 用詞 · 重點更新</p></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">2025 指引 · 怎麼讀</div>
+  <h2>建議等級：每一頁的 1、2a、2b、3 是什麼意思</h2><div class="rule" style="margin-bottom:18px"></div>
+  <div class="cols c2" style="gap:24px;align-items:start">
+    <div><h3 style="margin-bottom:10px">建議分級 COR（強度）</h3><table class="tight">
+      <tr><td style="width:24%"><span class="cor c1">1</span> 強</td><td>效益遠大於風險：「<b>建議</b>」「應施予」</td></tr>
+      <tr><td><span class="cor c2a">2a</span> 中</td><td>效益大於風險：「<b>合理</b>」「可能有用」</td></tr>
+      <tr><td><span class="cor c2b">2b</span> 弱</td><td>效益 ≥ 風險：「<b>可以考慮</b>」「效用未確立」</td></tr>
+      <tr><td><span class="cor c3">3</span> 無益</td><td>效益與風險相當：「<b>不建議</b>」</td></tr>
+      <tr><td><span class="cor c3">3</span> 有害</td><td>風險大於效益：「<b>可能有害</b>」「不應施予」</td></tr>
+    </table></div>
+    <div><h3 style="margin-bottom:10px">證據等級 LOE（品質）</h3><table class="tight">
+      <tr><td style="width:24%"><b>A</b></td><td>多篇高品質 RCT 或其統合分析</td></tr>
+      <tr><td><b>B-R</b></td><td>中品質 RCT</td></tr>
+      <tr><td><b>B-NR</b></td><td>設計良好的非隨機、觀察或登錄研究</td></tr>
+      <tr><td><b>C-LD</b></td><td>有限資料：研究設計或執行有限制</td></tr>
+      <tr><td><b>C-EO</b></td><td>專家意見共識</td></tr>
+    </table></div>
+  </div>
+  <div class="callout" style="margin-top:20px"><span class="h">讀法</span>強度和品質是兩件事：例如「評估並治療可逆原因」是 <span class="cor c1">1</span>（C-EO），強度高但證據來自專家共識。</div>
+  <div class="notes">之後每一章投影片都用這套標示。學員常把 2b 當成「建議」，要強調 2b 是「可以考慮、效用未確立」。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">2025 指引 · 架構</div>
+  <h2>生存之鏈：2025 整合成一條六環 <span class="tag new" style="font-size:16px">NEW 2025</span></h2><div class="rule" style="margin-bottom:20px"></div>
+  <div class="chain">
+    <div class="lk"><span>1</span>辨識心臟停止<br>啟動應變</div>
+    <div class="lk"><span>2</span>高品質<br>CPR</div>
+    <div class="lk"><span>3</span>去顫<br>電擊</div>
+    <div class="lk"><span>4</span>高級<br>復甦術</div>
+    <div class="lk"><span>5</span>心臟停止<br>後照護</div>
+    <div class="lk"><span>6</span>復原</div>
+  </div>
+  <div class="cols c2" style="gap:24px;margin-top:24px">
+    <div class="card navy"><h3>Utstein 生存公式</h3><p style="font-size:24px;margin:6px 0">存活率 ＝ <b>醫學科學</b> × <b>教育效能</b> × <b>在地執行</b></p><ul class="dots sm"><li>指引品質、施救者的教育、在地運作的生存之鏈，三者相乘</li><li>2025 指引就是用這個架構組織</li></ul></div>
+    <div class="card teal"><h3>一條鏈，四種情境通用</h3><ul class="dots sm"><li>成人、兒童、院內、院外原本四條鏈，2025 合成一條</li><li>「預防」尚未納入第七環</li><li>新生兒另有<b>新生兒照護之鏈</b></li></ul><p style="margin-top:8px;font-size:18px" class="muted">生存之鏈細節見第 3 章</p></div>
+  </div>
+  <div class="notes">這一頁只帶架構：Utstein 生存公式說明為什麼我們要上課（教育效能），生存之鏈說明這兩天的課程在鏈上的哪幾環。第 3、4 環是這兩天的重點，第 5 環在第 8 章。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">2025 指引 · 用詞</div>
+  <h2>用詞統一：講課與記錄都用同一套說法</h2><div class="rule" style="margin-bottom:22px"></div>
+  <table>
+    <tr><th style="width:24%">用詞</th><th>2025 定義</th></tr>
+    <tr><td><b>呼吸 breaths</b></td><td>口對口等人工呼吸；有脈搏無呼吸、或 CPR 時給的呼吸。「救援呼吸 rescue breaths」不再使用</td></tr>
+    <tr><td><b>通氣 ventilations</b></td><td>醫療人員用<b>裝置</b>給的呼吸：甦醒球、進階呼吸道</td></tr>
+    <tr><td><b>旁救者 lay rescuer</b></td><td>取代「一般民眾」「旁觀者」：強調<b>採取行動</b>，不只是在場</td></tr>
+    <tr><td><b>ROSC vs ROC</b></td><td>心臟自己恢復 → ROSC；經由機械方式（如 ECMO）恢復循環 → ROC</td></tr>
+  </table>
+  <div class="notes">用詞統一是為了教學與記錄一致。旁救者的概念第 3 章 BLS 會再講。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">2025 指引 · 成人 ALS</div>
+  <h2>成人高級救命術：這兩天會用到的更新</h2><div class="rule" style="margin-bottom:16px"></div>
+  <table class="tight">
+    <tr><th style="width:24%">主題</th><th>2025 建議</th><th style="width:16%">詳見</th></tr>
+    <tr><td><b>穩定度評估</b></td><td>快速評估臨床穩定度，更詳細描述器官灌流不良如何表現為不穩定</td><td>第 7 章</td></tr>
+    <tr><td><b>多型 VT</b></td><td>一律視為不穩定，<b>立即去顫</b> <span class="cor c1">1</span>；藥物只用來預防復發</td><td>第 7 章</td></tr>
+    <tr><td><b>AF / AFL 整流</b></td><td>起始能量直接用 <b>≥ 200 J</b>（AF <span class="cor c2a">2a</span>、AFL <span class="cor c2b">2b</span>），不再由低能量往上</td><td>第 7 章</td></tr>
+    <tr><td><b>給藥途徑</b></td><td><b>IV 優先</b> <span class="cor c1">1</span>，IV 失敗或不可行才 IO <span class="cor c2a">2a</span>；氣管內給藥不建議</td><td>第 6 章</td></tr>
+    <tr><td><b>DSD / 換向量</b></td><td>頑固性 VF：雙重連續去顫、換向量效用<b>未確立</b> <span class="cor c2b">2b</span></td><td>第 6 章</td></tr>
+    <tr><td><b>頭高位 CPR</b></td><td>證據有限，<b>不建議常規</b>使用</td><td>第 6 章</td></tr>
+  </table>
+  <div class="notes">⚠ 教材第 1 章「十大重點」寫雙重連續去顫與換向量「尚未證實有效，不建議使用」；2025 AHA Part 9 的寫法是效用未確立、可以考慮（2b），第 6 章已依指引更正。其餘與教材一致。每一項細節都在對應章節。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">2025 指引 · 系統與復甦後</div>
+  <h2>BLS、照護系統與復甦後：其他重點更新</h2><div class="rule" style="margin-bottom:16px"></div>
+  <div class="cols c3" style="gap:20px">
+    <div class="card navy"><h3>BLS</h3><ul class="dots sm"><li>異物哽塞：成人與兒童都<b>5 次拍背 ⇄ 5 次腹部擠壓</b>，從拍背開始</li><li>嬰兒壓胸：單手掌根或雙拇指環抱，<b>取消雙指法</b></li><li>疑似鴉片類過量：給呼吸 / 通氣，並給 <b>naloxone</b></li></ul></div>
+    <div class="card teal"><h3>照護系統</h3><ul class="dots sm"><li>預防院內心臟停止：早期預警系統、快速反應團隊</li><li>復甦團隊至少一位受過 ACLS 訓練</li><li>院外：多數情況<b>現場持續復甦</b>，不急著送醫</li><li>醫療人員急救時可用<b>認知輔助工具</b></li></ul></div>
+    <div class="card red"><h3>復甦後照護</h3><ul class="dots sm"><li>ROSC 後一律 <b>12 導程心電圖</b>；CT、心臟超音波可考慮</li><li>體溫控制 <b>32–37.5 °C</b>，無法聽從指令者至少 <b>36 小時</b></li><li>維持 <b>MAP ≥ 65 mmHg</b></li></ul></div>
+  </div>
+  <div class="callout" style="margin-top:20px"><span class="h">訓練</span>CPR 訓練使用<b>回饋裝置</b>；腳本化事後檢討、快速循環刻意練習可以考慮 → 這兩天的分站就是這樣進行。</div>
+  <div class="notes">BLS 的細節在第 3 章，復甦後照護在第 8 章（製作中）。體溫控制：2025 Part 11 建議 32–37.5 °C，對 ROSC 後無法聽從指令的成人，體溫控制至少 36 小時是合理的（2a）。</div>
+</section>
+
+<!-- ============ 03 UNIVERSAL ALGORITHM ============ -->
+<section class="slide divider">
+  <div class="kicker" style="position:absolute;left:84px;top:64px">Chapter 三 · Universal Algorithm</div>
+  <div class="big"><div class="no">03</div><h2>系統性評估處置</h2><p>初步印象 · BLS 評估 · ACLS 初步與再次評估</p></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">系統性評估 · 圖 2-1</div>
+  <h2>系統性評估：先看意識，再決定從哪裡開始</h2><div class="rule" style="margin-bottom:10px"></div>
+  <svg class="flow" id="f21" viewBox="0 0 1440 620"></svg>
+  <div class="notes">依教材圖 2-1 重繪。走近病人先看外觀：意識不清 → 可能是心臟停止，先做 BLS 評估「叫叫 CABD」，完成後再進入 ACLS 評估；意識清醒 → 不需要 BLS 評估，直接進入 ACLS 初步評估 ABCDE，再做再次評估 SAMPLE 與 5H5T。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">系統性評估 · ABCDE</div>
+  <h2>ACLS 初步評估：ABCDE</h2><div class="rule" style="margin-bottom:16px"></div>
+  <table>
+    <tr><th style="width:18%">項目</th><th style="width:36%">評估</th><th>處置</th></tr>
+    <tr><td><b>A 呼吸道</b></td><td>呼吸道通暢嗎？需要進階呼吸道嗎？</td><td>抽吸、口咽 / 鼻咽呼吸道、聲門上呼吸道，必要時氣管內管</td></tr>
+    <tr><td><b>B 呼吸</b></td><td>呼吸、氧合夠嗎？</td><td>給氧、甦醒球通氣，必要時呼吸器；維持 SpO₂ 約 90–98%</td></tr>
+    <tr><td><b>C 循環</b></td><td>血壓、心律、灌流</td><td>監視器、IV、輸液、升壓強心、抗心律不整藥物；收縮壓 &gt; 90、MAP ≥ 65</td></tr>
+    <tr><td><b>D 失能</b></td><td>神經功能：<b>AVPU</b>（清醒 / 對聲音 / 對痛 / 無反應）</td><td>想中風、腦損傷、低血糖</td></tr>
+    <tr><td><b>E 曝露</b></td><td>外觀：休克徵候、外傷、警示手環</td><td>依發現處理</td></tr>
+  </table>
+  <div class="callout" style="margin-top:18px"><span class="h">BLS 評估</span>意識不清先做 <b>叫叫 CABD</b>：叫病人、叫人幫忙，C 壓胸、A 呼吸道、B 呼吸、D 電擊（細節見第 3 章）。</div>
+  <div class="notes">ABCDE 的順序就是處理的優先順序：呼吸道沒有打開，後面都沒有意義。SpO₂ 與血壓目標依教材第 2 章；ROSC 後 MAP ≥ 65 mmHg 與 2025 Part 11 一致，各族群的 SpO₂ 目標見第 4 章。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">系統性評估 · 再次評估</div>
+  <h2>ACLS 再次評估：SAMPLE 與 5H5T</h2><div class="rule" style="margin-bottom:20px"></div>
+  <div class="cols c2" style="gap:24px">
+    <div class="card navy"><h3>SAMPLE 重點病史</h3><table class="tight">
+      <tr><td style="width:14%"><b>S</b></td><td>症狀與徵候</td></tr>
+      <tr><td><b>A</b></td><td>過敏史</td></tr>
+      <tr><td><b>M</b></td><td>藥物史</td></tr>
+      <tr><td><b>P</b></td><td>過去病史</td></tr>
+      <tr><td><b>L</b></td><td>最後一餐</td></tr>
+      <tr><td><b>E</b></td><td>發生經過</td></tr>
+    </table></div>
+    <div class="card red"><h3>5H5T 可逆原因</h3><table class="tight">
+      <tr><th>H</th><th>T</th></tr>
+      <tr><td>低血容 Hypovolemia</td><td>張力性氣胸 Tension pneumothorax</td></tr>
+      <tr><td>缺氧 Hypoxia</td><td>心包填塞 Tamponade</td></tr>
+      <tr><td>酸中毒 Hydrogen ion</td><td>中毒 Toxins</td></tr>
+      <tr><td>高 / 低血鉀 Hyper- / Hypokalemia</td><td>肺栓塞 Thrombosis, pulmonary</td></tr>
+      <tr><td>低體溫 Hypothermia</td><td>冠狀動脈栓塞 Thrombosis, coronary</td></tr>
+    </table></div>
+  </div>
+  <div class="callout" style="margin-top:20px"><span class="h">救不回來時問自己</span>「心臟停止的原因與加重因素是什麼？」「為什麼對治療沒有反應？」</div>
+  <div class="notes">5H5T 的細節與處置在第 6 章 PEA / Asystole。教材強調：這種思考方式讓很多病人對電擊產生反應，也讓非 VF 或對初始治療無反應的病人有救回的機會。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">系統性評估 · 危急病人</div>
+  <h2>危急但心臟未停止：三步驟</h2><div class="rule" style="margin-bottom:22px"></div>
+  <div class="cols c3" style="gap:22px">
+    <div class="card navy"><div class="stat" style="font-size:52px">①</div><h3 style="margin-top:8px">O₂ · IV · Monitor</h3><ul class="dots sm"><li>給氧（低血氧時）</li><li>建立 IV，必要時輸液</li><li>接上心電圖監視器</li></ul></div>
+    <div class="card teal"><div class="stat" style="font-size:52px">②</div><h3 style="margin-top:8px">Vital signs</h3><ul class="dots sm"><li>血壓、呼吸速率、脈搏</li><li>體溫、SpO₂</li><li>需要時 12 導程 EKG</li></ul></div>
+    <div class="card red"><div class="stat" style="font-size:52px">③</div><h3 style="margin-top:8px">低血壓：依序想</h3><ul class="dots sm"><li><b>Rate</b>：太快或太慢 → 心搏過速 / 過緩流程</li><li><b>Volume</b>：生理食鹽水 250–500 mL</li><li><b>Pump / Resistance</b>：仍低血壓 → 升壓劑</li></ul></div>
+  </div>
+  <div class="callout" style="margin-top:22px"><span class="h">急救五要素</span>BLS 評估、ACLS 初步評估、ACLS 再次評估，加上危急病人的這三步驟，教材統稱為「急救五要素」。</div>
+  <div class="notes">這三步驟就是心搏過緩、心搏過速流程圖第 ② 格的口訣「O₂、IV、Monitor、Vital signs、EKG」。低血壓的 Rate → Volume → Pump → Resistance 是第 10 章（急性肺水腫、低血壓、休克）的主軸。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">系統性評估 · 開始與終止</div>
+  <h2>何時開始、何時終止急救</h2><div class="rule" style="margin-bottom:18px"></div>
+  <div class="cols c2" style="gap:24px;align-items:start">
+    <div class="card navy"><h3>開始：沒有呼吸、脈搏就開始</h3><ul class="dots sm"><li>除非：身首異處、身體肢解、屍斑、屍僵</li><li>瞳孔放大、對光無反應<b>不是</b>不急救的理由</li><li>「急救 30 分鐘沒恢復就宣布死亡」<b>沒有科學證據</b></li></ul></div>
+    <div class="card red"><h3>終止：沒有單一指標</h3><ul class="dots sm"><li>院外依急救層級使用 BLS / ALS 終止急救規則；2025 提出<b>通用終止急救規則</b></li><li>已插管：ALS 急救 20 分鐘後 ETCO₂ ≤ 10 mmHg 可作為<b>多項因素之一</b></li><li>低體溫、懷孕、兒童：延長急救，不套用一般規則</li></ul></div>
+  </div>
+  <div class="callout" style="margin-top:20px"><span class="h">2025</span>終止急救納入照護系統，不只是醫師個人決定；更重視<b>家屬溝通</b>與<b>團隊事後檢討</b>。</div>
+  <div class="notes">ETCO₂ 的細節（未插管不可用特定數值決定終止，3 有害）在第 6 章 ETCO₂ 頁。院外終止急救規則：BLS 規則是沒有 EMS 目擊、沒有電擊、沒有 ROSC；ALS 規則再加上沒有旁救者 CPR、現場完整 ALS 後仍無 ROSC。</div>
+</section>
+
+<!-- ============ 04 TEAM ============ -->
+<section class="slide divider">
+  <div class="kicker" style="position:absolute;left:84px;top:64px">Chapter 四 · Team</div>
+  <div class="big"><div class="no">04</div><h2>高效能團隊</h2><p>時間 · 品質 · 協調 · 執行</p></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">高效能團隊 · 四大重點</div>
+  <h2>高效能團隊：時間、品質、協調、執行</h2><div class="rule" style="margin-bottom:22px"></div>
+  <div class="k4">
+    <div class="k"><span>時間</span><b>儘早 CPR、去顫</b><em>壓胸分率 CCF 越高越好</em></div>
+    <div class="k"><span>品質</span><b>速率、深度、回彈</b><em>減少中斷、避免過度通氣</em></div>
+    <div class="k"><span>協調</span><b>團隊合作</b><em>熟悉自己的角色任務</em></div>
+    <div class="k"><span>執行</span><b>組長領導</b><em>清楚指示、分派工作</em></div>
+  </div>
+  <div class="cols c2" style="gap:24px;margin-top:24px;align-items:center">
+    <div class="card teal" style="text-align:center"><div class="stat">≥ 60<small> %</small></div><h3 style="margin-top:6px">壓胸分率 CCF</h3><p>至少 60%，最好 ≥ 80%</p></div>
+    <div class="callout"><span class="h">為什麼重要</span>教材：CCF 每增加 10%，存活率約增加 11%。壓胸分率 ＝ 急救時間中真正在壓胸的比例。</div>
+  </div>
+  <div class="notes">教材第 2 章的四大重點。CCF 是整個 Megacode 評分很在意的指標，下一頁講怎麼減少中斷。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">高效能團隊 · 減少中斷</div>
+  <h2>減少中斷：五個會停壓胸的時機</h2><div class="rule" style="margin-bottom:20px"></div>
+  <div class="cols c2" style="gap:24px;align-items:start">
+    <div class="card red"><h3>壓胸可能中斷</h3><ul class="dots sm"><li>插管</li><li>心律分析</li><li>檢查脈搏</li><li>換手</li><li>去顫電擊</li></ul></div>
+    <div class="card navy"><h3>怎麼縮短</h3><ul class="dots sm"><li>暫停前 <b>15 秒</b>先準備：例如電擊前先充電</li><li>電擊在暫停後 <b>10 秒內</b>完成</li><li>每 <b>2 分鐘</b>換手，累了可以提早</li><li>插管由熟手執行，暫停儘量 &lt; 10 秒；失敗就回到甦醒球</li><li>使用即時<b>視聽回饋裝置</b></li></ul></div>
+  </div>
+  <div class="card teal" style="margin-top:20px"><h3>CPR 教練 CPR Coach</h3><p>站在壓胸者對面、回饋裝置旁，唸出 CPR 數據，協調開始與暫停（暫停儘量 &lt; 5 秒）。2020 年新增，原本由電擊者兼任；<b>2025 更強調這個角色，可以單獨由一人擔任</b>。</p></div>
+  <div class="notes">CPR 教練負責：開始 CPR、放 CPR 背板、分析心律、換手、電擊、插管時的口令與計時。第 6 章團隊角色頁寫的是電擊者兼任 CPR 教練，人手夠時可以單獨一人。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">高效能團隊 · 角色與溝通</div>
+  <h2>角色與溝通：每個人知道自己要做什麼</h2><div class="rule" style="margin-bottom:18px"></div>
+  <div class="cols c2" style="gap:24px;align-items:start">
+    <div class="card navy"><h3>六個角色＋CPR 教練</h3><ul class="dots sm"><li><b>組長</b>、<b>給藥</b>、<b>記錄計時</b>：常由有經驗的資深人員擔任</li><li><b>壓胸</b>、<b>呼吸道與給氧</b>、<b>電擊</b></li><li><b>CPR 教練</b>：可由電擊者兼任，或單獨一人</li></ul><p style="margin-top:8px;font-size:18px" class="muted">分站練習見第 6 章團隊角色、組長九件事</p></div>
+    <div><table class="tight">
+      <tr><th style="width:26%">層面</th><th>重點</th></tr>
+      <tr><td><b>角色</b></td><td>知道自己的<b>能力限制</b>；看到隊友可能出錯，給<b>建設性介入</b></td></tr>
+      <tr><td><b>內容</b></td><td><b>知識分享</b>、階段性<b>總結</b>、反覆<b>再評估</b>病人</td></tr>
+      <tr><td><b>方式</b></td><td><b>迴路式溝通</b>：組長下指令 → 組員複誦 → 組長確認；訊息清楚、互相尊重</td></tr>
+    </table></div>
+  </div>
+  <div class="callout" style="margin-top:20px"><span class="h">迴路式溝通</span>「給 epinephrine 1 mg IV」→「epinephrine 1 mg IV，給了」→「收到」。</div>
+  <div class="notes">角色和口令在第 6 章小站教學會實際練習，這裡只建立觀念。</div>
+</section>
+
+<!-- ============ 05 MEGACODE ============ -->
+<section class="slide divider">
+  <div class="kicker" style="position:absolute;left:84px;top:64px">Chapter 五 · Megacode</div>
+  <div class="big"><div class="no">05</div><h2>Megacode</h2><p>組長的任務 · 通過的兩個原則 · 事前簡報與事後檢討</p></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Megacode · 組長</div>
+  <h2>Megacode：把學到的全部用在一個病人身上</h2><div class="rule" style="margin-bottom:20px"></div>
+  <div class="cols c2" style="gap:24px;align-items:start">
+    <div class="card navy"><h3>組長的四個責任</h3><ul class="dots sm"><li>做決策、發號施令，主導急救</li><li>督導組員做好各自的部分</li><li>評估病人，決定繼續或停止急救</li><li>解決急救過程中發生的問題</li></ul></div>
+    <div class="card red"><h3>常犯的錯誤</h3><ul class="dots sm"><li>心律改變時<b>沒有檢查脈搏</b></li><li>ACLS 之前<b>沒有先做 BLS</b></li><li>沒有督導組員</li><li>急救無效時，沒有再確認氣管內管位置</li></ul></div>
+  </div>
+  <div class="callout" style="margin-top:22px"><span class="h">精神</span>把安妮當成真的病人：該做的事<b>直接動手做</b>，不是只用嘴巴說。</div>
+  <div class="notes">Megacode 是 ACLS 的整合，不只訓練組長，更強調團隊合作。第二天下午的 Megacode Test 就是用這個標準。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Megacode · 通過</div>
+  <h2>通過 Megacode：兩個原則、八個元素</h2><div class="rule" style="margin-bottom:18px"></div>
+  <div class="cols c46" style="gap:24px;align-items:start">
+    <div><div class="card red"><h3>兩個原則</h3><ul class="dots sm"><li>眼睛看<b>監視器</b>：心律改變 → <b>先摸脈搏</b>，再認心律，走對應流程</li><li>眼睛看<b>組員</b>：是否做了該做的事</li></ul></div>
+      <div class="card navy" style="margin-top:16px"><h3>記錄計時</h3><p>記下時間、心律、生命徵象與每一個處置：電擊要寫焦耳數與同步或去顫；給藥要寫藥名、劑量、途徑。</p></div></div>
+    <div class="card teal"><h3>好的 Megacode 包含</h3><ol style="font-size:20px;line-height:1.6;padding-left:26px">
+      <li>指導員事前簡報</li><li>角色任務分配</li><li>高品質 CPR，每 2 分鐘喊「停止壓胸、分析心律、交換角色」</li><li>迴路式溝通、清楚訊息、互相尊重</li><li>CPR 教練監督壓胸品質</li><li>分析救不回來的原因，處理可逆原因</li><li>復甦後照護</li><li>用 GAS 方法事後檢討</li></ol></div>
+  </div>
+  <div class="notes">最重要的是流程要記得很熟。各流程在第 6、7 章，教科書附錄也有「如何通過 Mega Code」與 Mega Code 紀錄範本。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Megacode · 簡報與檢討</div>
+  <h2>事前簡報與事後檢討：GAS</h2><div class="rule" style="margin-bottom:20px"></div>
+  <div class="cols c2" style="gap:24px;align-items:start">
+    <div class="card navy"><h3>事前簡報 Prebriefing</h3><ul class="dots sm"><li>自我介紹，說明模擬環境與期望</li><li>解釋模擬教學的優點與限制</li><li>說明流程細節與何時事後檢討</li><li>讓學員分享想法與問題、討論團隊目標</li></ul></div>
+    <div class="card teal"><h3>事後檢討 Debriefing</h3><div style="display:flex;gap:10px;margin:8px 0 10px">
+      <div class="stat" style="font-size:44px">G</div><div style="align-self:center;font-size:20px">蒐集 Gather：發生了什麼</div></div>
+      <div style="display:flex;gap:10px;margin-bottom:10px"><div class="stat" style="font-size:44px">A</div><div style="align-self:center;font-size:20px">分析 Analyze：哪些做得好、哪些可以更好</div></div>
+      <div style="display:flex;gap:10px"><div class="stat" style="font-size:44px">S</div><div style="align-self:center;font-size:20px">總結 Summarize：帶走什麼</div></div></div>
+  </div>
+  <div class="callout" style="margin-top:20px"><span class="h">為什麼要檢討</span>結構化、以學員為中心的事後檢討可增進團隊合作；在真實急救中進行，也可改善病人存活。</div>
+  <div class="notes">分站教學與 Megacode 後都用 GAS 檢討。事後檢討檢查表：讓學員參與、有架構、促進自我反思、確認做得好與不好的地方、找出改善策略、評估團隊目標是否達成。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">總結</div>
+  <h2>重點回顧</h2><div class="rule" style="margin-bottom:18px"></div>
+  <div class="cols c2" style="gap:22px">
+    <div class="card navy"><h3>2025 指引</h3><ul class="dots sm"><li>看懂 <span class="cor c1">1</span> <span class="cor c2a">2a</span> <span class="cor c2b">2b</span> <span class="cor c3">3</span>：強度與證據是兩件事</li><li>生存之鏈整合成一條六環</li><li>IV 優先、多型 VT 立即去顫、AF / AFL ≥ 200 J</li></ul></div>
+    <div class="card teal"><h3>系統性評估</h3><ul class="dots sm"><li>初步印象 → BLS（叫叫 CABD）→ ABCDE → SAMPLE / 5H5T</li><li>危急病人：O₂ · IV · Monitor → Vital signs → Rate / Volume / Pump</li></ul></div>
+    <div class="card red"><h3>高效能團隊</h3><ul class="dots sm"><li>時間、品質、協調、執行</li><li>CCF ≥ 60%，最好 ≥ 80%</li><li>迴路式溝通、CPR 教練</li></ul></div>
+    <div class="card amber"><h3>Megacode</h3><ul class="dots sm"><li>看監視器：心律改變先摸脈搏</li><li>看組員：督導每個角色</li><li>結束後用 GAS 檢討</li></ul></div>
+  </div>
+  <div class="notes">講師對照（教材 vs 2025 AHA）：教材第 1 章十大重點寫雙重連續去顫與換向量「不建議使用」，2025 Part 9 為效用未確立（2b）。教材第 1 章的「十大重點」是整份 2025 指引的重點，不完全等於 AHA Part 9 成人 ALS 的 Top 10 take-home messages。CPR 教練：教材第 2 章寫 2025 可單獨一人擔任；第 6 章團隊角色頁寫的是電擊者兼任，兩者並不衝突。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">參考資料</div>
+  <h2>參考資料 <small>點擊「連結 ↗」開啟原文</small></h2><div class="rule" style="margin-bottom:18px"></div>
+  <ul class="refs">
+    <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">教材</span>胡勝川、楊久滕。〈第 1 章 2025 年 CPR 和 ECC 指導原則更新之處〉〈第 2 章 急救概論（系統性評估處置及高效能團隊）〉。ACLS 精華 第七版。圖 2-1 依原圖內容重繪。</li>
+    <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">指引</span>2025 AHA Guidelines for CPR and ECC（各 Part 全文）。<a href="https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines" target="_blank" rel="noopener">連結 ↗</a></li>
+    <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">指引</span>Part 4: Systems of Care. <i>Circulation</i> 2025;152(suppl 2):S353–S384. <a href="https://doi.org/10.1161/CIR.0000000000001378" target="_blank" rel="noopener">連結 ↗</a></li>
+    <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">指引</span>Part 9: Adult Advanced Life Support. <i>Circulation</i> 2025;152(16 suppl 2):S538–S577. <a href="https://doi.org/10.1161/CIR.0000000000001376" target="_blank" rel="noopener">連結 ↗</a></li>
+    <li><span class="tag ok" style="vertical-align:1px;margin-right:8px">指引</span>Part 11: Post–Cardiac Arrest Care. 2025 AHA Guidelines for CPR and ECC. <a href="https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care" target="_blank" rel="noopener">連結 ↗</a></li>
+  </ul>
+  <div class="callout" style="margin-top:20px;font-size:18px;padding:10px 18px"><span class="h">使用聲明</span>本投影片供 ACLS 教學使用，課程時段依當期課程表為準。</div>
+</section>
+
+</div></div>
+
+<div id="bar"></div>
+<div id="help">← → 翻頁 · F 全螢幕 · N 備註 · E 播放心電圖 · P 列印</div>
+<div id="notes"></div>
+<nav id="mnav"><button id="mprev" aria-label="上一頁">‹</button><div class="mid"><span id="mpg"></span><button class="nb" id="mnotes">備註</button></div><button id="mnext" aria-label="下一頁">›</button></nav>
+
+<script src="../shared/flow.js"></script>
+<script>
+/* 圖 2-1 系統性評估處置 */
+flow("f21",[
+ {x:520,y:10,w:400,h:110,t:"初步印象\n走近病人：意識清醒嗎？",k:"dec",fs:22},
+ {x:40,y:200,w:440,h:230,t:"BLS 評估：叫叫 CABD\n叫：拍肩呼叫，檢查反應\n叫：求救、拿電擊器\n同時看呼吸與脈搏\nC 壓胸 · A 呼吸道 · B 呼吸 · D 電擊",k:"navy",fs:20},
+ {x:540,y:400,w:380,h:200,t:"ACLS 初步評估\nA 呼吸道 · B 呼吸\nC 循環 · D 失能\nE 曝露",k:"key",fs:22},
+ {x:990,y:400,w:410,h:200,t:"ACLS 再次評估\nSAMPLE 重點病史\n5H5T 可逆原因",fs:22}
+],[
+ {p:[[520,65],[260,65],[260,200]],l:"意識不清",lx:390,ly:52},
+ {p:[[720,120],[720,400]],l:"意識清醒",lx:735,ly:270,a:"start"},
+ {p:[[260,430],[260,500],[540,500]],l:"完成 BLS 後",lx:280,ly:470,a:"start"},
+ {p:[[920,500],[990,500]]}
+]);
+</script>
+<script src="../shared/deck.js"></script>
+<script src="../shared/ecg.js"></script>
+</body>
+</html>
